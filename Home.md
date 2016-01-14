@@ -8,7 +8,7 @@
 
 ## Team members
 
-1. [Dan Minert](https://github.com/Danation)
+* [Dan Minert](https://github.com/Danation)
 * [Chris Prestwich](https://github.com/capchu)
 * [Ethan Neal](https://github.com/ethanln)
 * [Christopher Ward](https://github.com/cward5)
