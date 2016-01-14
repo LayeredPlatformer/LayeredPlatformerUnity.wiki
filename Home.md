@@ -2,7 +2,7 @@
 
 [Team Deliverables](Team Deliverables)
 
-[Slack Team URL](https://layeredplatformer.slack.com/) (invite required)
+[Slack Team URL](https://layeredplatformer.slack.com/) (Email invite required, unfortunately. Please email Dan)
 
 [WhenIsGood](http://whenisgood.net/89thy5h)
 
@@ -14,8 +14,6 @@
 * [Christopher Ward](https://github.com/cward5)
 * [Jameson Saunders](https://github.com/MrDrProfX)
 * [Nick Clawson](https://github.com/NickClawson93)
-* [JanPaul Bergeson](https://github.com/japhib)
-* [Garrett Hartley](https://github.com/GarrettHartley)
 * [Jeffrey Thompson](https://github.com/fudge22)
 * [Kristopher Miles](https://github.com/kristopher-miles)
 
