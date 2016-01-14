@@ -7,7 +7,6 @@
 1. [Dan Minert](https://github.com/Danation)
 * [Chris Prestwich](https://github.com/capchu)
 * [Ethan Neal](https://github.com/ethanln)
-* [Tanner Madsen](https://github.com/tanmad21)
 * [Christopher Ward](https://github.com/cward5)
 * [Jameson Saunders](https://github.com/MrDrProfX)
 * [Nick Clawson](https://github.com/NickClawson93)
