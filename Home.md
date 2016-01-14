@@ -2,7 +2,7 @@
 
 [Team Deliverables](Team Deliverables)
 
-[Slack Team](https://layeredplatformer.slack.com/) (Email invite required, unfortunately. Please email Dan)
+[Slack Team](https://layeredplatformer.slack.com/) (Email invite required, unfortunately. Please email Dan your email address to obtain an invite)
 
 [WhenIsGood](http://whenisgood.net/89thy5h)
 
