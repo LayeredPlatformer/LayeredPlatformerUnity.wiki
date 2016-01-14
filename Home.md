@@ -1,5 +1,7 @@
 # Multilayer platformer
 
+[Team Deliverables](Team Deliverables)
+
 ## Game format
 
 This project is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Metroid](https://en.wikipedia.org/wiki/Metroid_(video_game)), [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.) and [Wario Land](https://en.wikipedia.org/wiki/Virtual_Boy_Wario_Land)
