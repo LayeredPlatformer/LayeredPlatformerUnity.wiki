@@ -2,6 +2,8 @@
 
 [Team Deliverables](Team Deliverables)
 
+[Slack Team URL](https://layeredplatformer.slack.com/) (invite required)
+
 ## Team members
 
 1. [Dan Minert](https://github.com/Danation)
