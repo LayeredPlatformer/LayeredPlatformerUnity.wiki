@@ -2,6 +2,20 @@
 
 [Team Deliverables](Team Deliverables)
 
+## Team members
+
+1. [Dan Minert](https://github.com/Danation)
+* [Chris Prestwich](https://github.com/capchu)
+* [Ethan Neal](https://github.com/ethanln)
+* [Tanner Madsen](https://github.com/tanmad21)
+* [Christopher Ward](https://github.com/cward5)
+* [Jameson Saunders](https://github.com/MrDrProfX)
+* [Nick Clawson](https://github.com/NickClawson93)
+* [JanPaul Bergeson](https://github.com/japhib)
+* [Garrett Hartley](https://github.com/GarrettHartley)
+* [Jeffrey Thompson](https://github.com/fudge22)
+* [Kristopher Miles](https://github.com/kristopher-miles)
+
 ## Game format
 
 This project is inspired by famous 2D [platformers](https://en.wikipedia.org/wiki/Platform_game), such as [Metroid](https://en.wikipedia.org/wiki/Metroid_(video_game)), [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.) and [Wario Land](https://en.wikipedia.org/wiki/Virtual_Boy_Wario_Land)
@@ -40,17 +54,3 @@ When you drop to a lower layer, the upper layer could still be visible (at lower
 Something like this:
 
 ![Layer 1](http://i.imgur.com/nuUE5jq.png) ![Layer 2](http://i.imgur.com/74ygnQj.png) ![Layer 3](http://i.imgur.com/FvKeFXI.png) ![Layer 4](http://i.imgur.com/NIMl09N.png)
-
-## Team members
-
-1. [Dan Minert](https://github.com/Danation)
-* [Chris Prestwich](https://github.com/capchu)
-* [Ethan Neal](https://github.com/ethanln)
-* [Tanner Madsen](https://github.com/tanmad21)
-* [Christopher Ward](https://github.com/cward5)
-* [Jameson Saunders](https://github.com/MrDrProfX)
-* [Nick Clawson](https://github.com/NickClawson93)
-* [JanPaul Bergeson](https://github.com/japhib)
-* [Garrett Hartley](https://github.com/GarrettHartley)
-* [Jeffrey Thompson](https://github.com/fudge22)
-* [Kristopher Miles](https://github.com/kristopher-miles)
