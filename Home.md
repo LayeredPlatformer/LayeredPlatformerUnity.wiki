@@ -4,6 +4,8 @@
 
 [Slack Team URL](https://layeredplatformer.slack.com/) (invite required)
 
+[WhenIsGood](http://whenisgood.net/89thy5h)
+
 ## Team members
 
 1. [Dan Minert](https://github.com/Danation)
