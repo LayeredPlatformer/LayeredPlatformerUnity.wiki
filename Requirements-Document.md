@@ -5,3 +5,5 @@ We are required to include two detailed descriptions in the requirements documen
  * What we expect to complete this semester.  This could be a subset of the Minimum Viable Product if the project is huge.  Or it could be much more complex if the Minimum Viable Product should be fairly simple.
 
 They also strongly suggested listening to the Requirements podcasts and following some of the guidelines in that lecture.
+
+One idea: We can put these requirements in a markdown file in a git repository.
