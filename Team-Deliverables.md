@@ -1,6 +1,6 @@
 [Team Deliverable #1: Publically Accessible Project Wiki](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki) (Due 1/16/16)
 
-Team Deliverable #2: Organization Chart (Due 1/23/16)
+[Team Deliverable #2: Organization Chart](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki/Organization-Chart) (Due 1/23/16)
 
 [Team Deliverable #3: Requirements Document](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki/Requirements-Document) (Due 1/30/16)
 
