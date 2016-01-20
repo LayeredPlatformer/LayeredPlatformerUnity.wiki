@@ -1,4 +1,4 @@
-We are required to include two detailed descriptions in the requirements document:
+We are required to include the following detailed descriptions in the requirements document:
 * Minimum Viable Product
  * Minimum product we'd release.  Does not have to be fully featured, but it must meet the main goals.
 * Semester Milestone
