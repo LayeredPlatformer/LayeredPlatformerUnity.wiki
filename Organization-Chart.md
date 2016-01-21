@@ -3,25 +3,25 @@ The requirements for this team deliverable were very nebulous.
 Team lead: Dan
 
 # Assets
-Chris P (lead)
-Nick
+Chris P (lead)<br>
+Nick<br>
 Ethan
 
 # Core game mechanics
-Jameson (lead)
+Jameson (lead)<br>
 Dan
 
 # Storyline
-Kris (lead)
+Kris (lead)<br>
 Chris W
 
 ## Level Design
-Sub of Storyline (after main story complete)
+Sub of Storyline (after main story complete)<br>
 Everybody
 
 # AI
-Jeff (lead)
-Kris
-Nick
+Jeff (lead)<br>
+Kris<br>
+Nick<br>
 Jameson
 
