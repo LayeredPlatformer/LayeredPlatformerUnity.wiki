@@ -1,5 +1,5 @@
-BlinkShadow
-ShadowBlink
-ShadowBlinker
+* BlinkShadow
+* ShadowBlink
+* ShadowBlinker
 
-"Blink and you're dead"
+* "Blink and you're dead"
