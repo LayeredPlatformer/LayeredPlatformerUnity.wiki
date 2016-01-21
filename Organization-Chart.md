@@ -15,7 +15,7 @@ Dan
 Kris (lead)<br>
 Chris W
 
-## Level Design
+### Level Design
 Sub of Storyline (after main story complete)<br>
 Everybody
 
