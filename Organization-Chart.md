@@ -15,6 +15,10 @@ Dan
 Kris (lead)
 Chris W
 
+## Level Design
+Sub of Storyline (after main story complete)
+Everybody
+
 # AI
 Jeff (lead)
 Kris
