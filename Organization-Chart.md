@@ -15,13 +15,13 @@ Dan
 Kris (lead)<br>
 Chris W
 
-### Level Design
-Sub of Storyline (after main story complete)<br>
-Everybody
-
 # AI
 Jeff (lead)<br>
 Kris<br>
 Nick<br>
 Jameson
 
+### Level Design
+TBD<br>
+Sub of Storyline? Sub of Assets?  Sub of core game play?<br>
+Everybody
