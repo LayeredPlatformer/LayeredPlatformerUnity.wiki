@@ -3,8 +3,9 @@ Agenda
 
 Full Team (30 minutes)
 ----------------------
+
 * Dan talks about team and inner team management
-* Dan preaches about Slack (and talks about communication expectations).
+* Dan preaches about Slack (and talks about communication).
 * Decide on main story points
  * Sci-Fi or Fantasy?
  * Tone.  Dark, wacky, happy, gritty, scary? etc.
