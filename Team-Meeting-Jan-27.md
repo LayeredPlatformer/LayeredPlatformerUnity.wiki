@@ -15,6 +15,7 @@ Full Team (30 minutes)
  * Velocity?  When shadow blinking, keep the current velocity or the shadow velocity?
  * Can you jump directly off of a blink?
  * Time delay to help users? (Perhaps configurable)
+* Does everything have enough work to do?
 * Deliverable: Requirements document
  * Discuss requirements
  * Assign people to formalize the document
