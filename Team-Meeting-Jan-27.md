@@ -11,6 +11,10 @@ Full Team (30 minutes)
  * Tone.  Dark, wacky, happy, gritty, scary? etc.
  * Morality of protagonist.  Completely good guy?  Anti-hero? Fully gray? Mostly good but checkered past?
  * Very basic story points (let's not write a book here).
+* Game mechanics ideas
+ * Velocity?  When shadow blinking, keep the current velocity or the shadow velocity?
+ * Can you jump directly off of a blink?
+ * Time delay to help users? (Perhaps configurable)
 * Deliverable: Requirements document
  * Discuss requirements
  * Assign people to formalize the document
