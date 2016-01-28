@@ -10,14 +10,9 @@ Thematic ideas
 * Switch
 * Swap
 * Bounce
-
-Combinations
-------------
-
-* BlinkShadow
-* ShadowBlink
-* ShadowBlinker
-* "Blink and you're dead"
-* BlinkJump
-* ShadowJump
-* etc.
+* Mix
+* Paradox
+* Parallax
+* Layers
+* RGB
+* Time
