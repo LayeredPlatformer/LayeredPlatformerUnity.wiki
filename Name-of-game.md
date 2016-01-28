@@ -1,7 +1,9 @@
+* Blink
+* Shadow
+* Jump
 * BlinkShadow
 * ShadowBlink
 * ShadowBlinker
 * "Blink and you're dead"
-* "Jump"
-* "BlinkJump"
-* "ShadowJump"
+* BlinkJump
+* ShadowJump
