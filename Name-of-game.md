@@ -4,6 +4,8 @@ Thematic ideas
 * Blink
 * Shadow
 * Jump
+* Paradox
+* Parallax
 * Wink
 * Hop
 * Kite
@@ -11,8 +13,7 @@ Thematic ideas
 * Swap
 * Bounce
 * Mix
-* Paradox
-* Parallax
 * Layers
 * RGB
+* Color
 * Time
