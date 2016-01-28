@@ -1,5 +1,19 @@
-* BlinkShadow
-* ShadowBlink
-* ShadowBlinker
+Thematic ideas
+--------------
 
-* "Blink and you're dead"
+* Blink
+* Shadow
+* Jump
+* Paradox
+* Parallax
+* Wink
+* Hop
+* Kite
+* Switch
+* Swap
+* Bounce
+* Mix
+* Layers
+* RGB
+* Color
+* Time
