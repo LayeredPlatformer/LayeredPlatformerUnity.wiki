@@ -36,6 +36,8 @@ In order for the product to be released to the market, it needs to be a complete
   * Basic attack
   * Layer cycle
   * Shadow Blink
+    * Shadow Trail: The player has a time shadow of himself trail behind him.
+    * Shadow Blink: The player can teleport to the layer and position of his shadow.
 
 ### Introduction
 
