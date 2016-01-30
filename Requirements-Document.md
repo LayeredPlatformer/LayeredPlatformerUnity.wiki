@@ -31,15 +31,15 @@ In order for the product to be released to the market, it needs to be a complete
 * Game beginning
 * Game end
 * Interface
-** Start screen
-** Pause screen
+  * Start screen
+  * Pause screen
 * Dialog skip
 * Player abilities
-** Left/right movement
-** Jump
-** Basic attack
-** Layer cycle
-** Shadow Blink
+  * Left/right movement
+  * Jump
+  * Basic attack
+  * Layer cycle
+  * Shadow Blink
 
 ### Introduction
 
