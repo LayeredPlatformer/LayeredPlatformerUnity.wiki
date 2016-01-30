@@ -1,12 +1,8 @@
 # General Information
 
-### Purpose
-
-The purpose of this requirements document is to provide documentation that describes the Layered Platformer project. <br>
-
 ### Overview
 
-The Layered Platformer project will create a mobile game using the Unity3D game development tool. The game will be developed to be a 2D platformer game with an additional depth aspect. This game will developed with the intent to be released to the mobile app market.<br>
+The Layered Platformer project purpose is to create a mobile game using the Unity3D game development tool. The game will be developed as a 2D platformer game with an additional depth aspect. This game will be released to the major mobile app markets.<br>
 
 ### Scope
 
