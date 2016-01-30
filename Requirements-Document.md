@@ -24,13 +24,11 @@ The Layered Platformer project will design, implement, and release a mobile game
 
 ### Minimum Viable Product
 
-Summary
+### Summary
 
 In order for the product to be released to the market, it needs to be a complete game. This means that there needs to be a specific beginning and end to the game. There will be a normal game interface, which includes a start screen and a pause screen. There needs to be user controls, which correctly controls the movement, attacks, and special abilities of the character. The game needs to include at least one attack and one special ability. This special ability will be the ability to switch between the different layers. The game needs to be able to pause. There will be dialogue telling the story that the game develops. There needs to be functionality to be able to skip different dialogue screens.<br>
 
-### Basic Story
-
-Introduction
+### Introduction
 
 There will be an introduction to the game which teaches the player how to play. It provides an overview for the different controls in the game.<br>
 
