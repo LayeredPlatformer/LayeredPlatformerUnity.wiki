@@ -32,9 +32,9 @@ In order for the product to be released to the market, it needs to be a complete
 * Dialog skip
 * Player abilities
   * Left/right movement
-  * Jump
-  * Basic attack
-  * Layer cycle
+  * Jump: The player can jump when grounded.
+  * Basic attack: The player can basic attack targetable objects to damage them.
+  * Layer cycle: The player can cycle through time layers in a single direction, linearly.
   * Shadow
     * Shadow trail: The player has a time shadow of himself trail behind him.
     * Shadow blink: The player can teleport to the layer and position of his shadow.
