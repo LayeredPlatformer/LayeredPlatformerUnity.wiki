@@ -1,11 +1,57 @@
-We are required to include the following detailed descriptions in the requirements document:
-* Minimum Viable Product
- * Minimum product we'd release.  Does not have to be fully featured, but it must meet the main goals.
-* Semester Milestone
- * What we expect to complete this semester.  This could be a subset of the Minimum Viable Product if the project is huge.  Or it could be much more complex if the Minimum Viable Product should be fairly simple.
-* Traceability
- * "Implement some way to trace all through the project" or something like that.  I'm a little vague on this.
+# General Information
 
-They also strongly suggested listening to the Requirements podcasts and following some of the guidelines in that lecture.
+### Purpose
 
-One idea: We can put these requirements in a markdown file in a git repository.
+The purpose of this requirements document is to provide documentation that describes the Layered Platformer project. <br>
+
+### Overview
+
+The Layered Platformer project will create a mobile game using the Unity3D game development tool. The game will be developed to be a 2D platformer game with an additional depth aspect. This game will developed with the intent to be released to the mobile app market.<br>
+
+### Scope
+
+This requirements document will outline the Business requirements and the functional requirements for the Layered Platformer project. It will also outline traceability as well as a semester milestone.<br>
+
+
+
+# Business Requirements
+
+The Layered Platformer project will design, implement, and release a mobile game. This game is going to be released to both the Android and iOS app stores. <br>
+
+
+
+# Functional Requirements
+
+### Minimum Viable Product
+
+Summary
+
+In order for the product to be released to the market, it needs to be a complete game. This means that there needs to be a specific beginning and end to the game. There will be a normal game interface, which includes a start screen and a pause screen. There needs to be user controls, which correctly controls the movement, attacks, and special abilities of the character. The game needs to include at least one attack and one special ability. This special ability will be the ability to switch between the different layers. The game needs to be able to pause. There will be dialogue telling the story that the game develops. There needs to be functionality to be able to skip different dialogue screens.<br>
+
+### Basic Story
+
+Introduction
+
+There will be an introduction to the game which teaches the player how to play. It provides an overview for the different controls in the game.<br>
+
+### Game Play Summary
+
+The game that is going to be developed tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further. This exploration reveals that one of the Watchers has taken it upon himself to alter the original timeline, changing things wherever he goes. The main character follows the Watcher’s clockwork minions into the past (where he will then proceed to fight against them in search of the Watcher responsible for the alterations in the timeline), ultimately coming across the Watcher of Charity. The main character then fights with the watcher. As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal. <br>
+
+### Ending Credits
+
+At the end of the game, the ending credits are shown. Afterwards, the start screen loads and the user can choose to play a new game.<br>
+
+### Cross-Platform
+
+This game will be released to both the Android and the iOS markets. This will allow a variety of users to download and enjoy playing the game.<br>
+
+
+
+# Semester Milestone
+
+The Layered Platform project has the goal to create a full story and to implement this full story on top of the minimum viable product. This story features additional watchers who will be fought and the Master Watcher who will represent the end boss. The game will be divided into levels, with a different Watcher that is encountered at the end of each level. Different layers are introduced representing different time periods and the user will be able to switch between these layers throughout the game. Additionally, the user will have more special abilities and the enemies will be more effective against the user, increasing difficulty.<br>
+
+
+# Traceability
+In order to track the implementation of the requirements, the detailed requirements will be added to a Trello board, which is an app that monitors the execution of different tasks represented by cards and lists of cards. These cards will be moved through the different lists, providing a timestamp as they are moved. Additional information can be added to each card including comments or screenshots.<br>
