@@ -43,9 +43,9 @@ In order for the product to be released to the market, it needs to be a complete
 
 There will be an introduction to the game which teaches the player how to play. It will provide an overview for the different controls in the game.<br>
 
-### Gameplay Summary
+### Plot Summary
 
-The game that is going to be developed tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further. This exploration reveals that one of the Watchers has taken it upon himself to alter the original timeline, changing things wherever he goes. The main character follows the Watcher’s clockwork minions into the past (where he will then proceed to fight against them in search of the Watcher responsible for the alterations in the timeline), ultimately coming across the Watcher of Charity. The main character then fights with the watcher. As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal. <br>
+The game tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further. This exploration reveals that one of the Watchers has taken it upon himself to alter the original timeline, changing things wherever he goes. The main character follows the Watcher’s clockwork minions into the past (where he will then proceed to fight against them in search of the Watcher responsible for the alterations in the timeline), ultimately coming across the Watcher of Charity. The main character then fights with the watcher. As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal. <br>
 
 ### Ending Credits
 
