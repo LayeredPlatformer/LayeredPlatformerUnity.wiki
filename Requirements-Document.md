@@ -41,7 +41,7 @@ In order for the product to be released to the market, it needs to be a complete
 
 ### Introduction
 
-There will be an introduction to the game which teaches the player how to play. It provides an overview for the different controls in the game.<br>
+There will be an introduction to the game which teaches the player how to play. It will provide an overview for the different controls in the game.<br>
 
 ### Gameplay Summary
 
