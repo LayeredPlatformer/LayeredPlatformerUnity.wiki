@@ -6,7 +6,7 @@ The Layered Platformer project purpose is to create a mobile game using the Unit
 
 ### Scope
 
-This requirements document will outline the Business requirements and the functional requirements for the Layered Platformer project. It will also outline traceability as well as a semester milestone.<br>
+This requirements document outlines the Business Requirements, Functional Requirements, and Traceability for the Layered Platformer project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
 
 
 
