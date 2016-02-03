@@ -1,10 +1,10 @@
 # 1 General Information
 
-### 1.1 Project Overview
+## 1.1 Project Overview
 
 The Layered Platformer project purpose is to create a mobile game using the Unity3D game development tool. The game will be developed as a 2D platformer game with an additional depth aspect. This game will be released to the major mobile app markets.<br>
 
-### 1.2 Requirements Document Scope
+## 1.2 Requirements Document Scope
 
 This Requirements Document outlines the Business Requirements, Functional Requirements, and Traceability for the this project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
 
@@ -18,7 +18,7 @@ The Layered Platformer project will release a mobile game. This game will be rel
 
 # 3 Functional Requirements
 
-### 3.1 Minimum Viable Product
+## 3.1 Minimum Viable Product
 
 ### 3.1.1 Summary
 
@@ -63,7 +63,7 @@ This game will be released to both the Android and the iOS markets. This will al
 
 
 
-### 3.2 Semester Milestone
+## 3.2 Semester Milestone
 
 After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers (3.2.1) to be defeated and the Master Watcher who will represent the end boss. The game will be divided into levels (3.2.2), with a different Watcher that is encountered at the end of each level. Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game. Additionally, the user will have more special abilities and the enemies will be more effective against the user. (3.2.3) <br>
 
