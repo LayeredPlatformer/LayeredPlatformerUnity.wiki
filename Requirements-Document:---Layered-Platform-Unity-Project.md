@@ -24,20 +24,22 @@ The Layered Platformer project will release a mobile game. This game will be rel
 
 In order for the product to be released to the market, it needs to be a complete game. This means that there needs to be a specific beginning and end to the game. There will be a normal game interface, which includes a start screen and a pause screen. There needs to be user controls, which correctly controls the movement, attacks, and special abilities of the character. The game needs to include at least one attack and one special ability. This special ability will be the ability to switch between the different layers. The game needs to be able to pause. There will be dialogue telling the story that the game develops. There needs to be functionality to be able to skip different dialogue screens.<br>
 
-* Game beginning (3.1.1.1)
-* Game end (3.1.1.2)
+### 3.1.2 Specifics
+
+* Game beginning (3.1.2.1)
+* Game end (3.1.2.2)
 * Interface
-  * Start screen (3.1.1.3)
-  * Pause screen (3.1.1.4)
-* Dialog skip (3.1.1.5)
+  * Start screen (3.1.2.3)
+  * Pause screen (3.1.2.4)
+* Dialog skip (3.1.2.5)
 * Player abilities
-  * Left/right movement (3.1.1.6)
-  * Jump: The player can jump when grounded. (3.1.1.7)
-  * Basic attack: The player can basic attack targetable objects to damage them. (3.1.1.8)
-  * Layer cycle: The player can cycle through time layers in a single direction, linearly. (3.1.1.9)
+  * Left/right movement (3.1.2.6)
+  * Jump: The player can jump when grounded. (3.1.2.7)
+  * Basic attack: The player can basic attack targetable objects to damage them. (3.1.2.8)
+  * Layer cycle: The player can cycle through time layers in a single direction, linearly. (3.1.2.9)
   * Shadow
-    * Shadow trail: The player has a time shadow of himself trail behind him. (3.1.1.10)
-    * Shadow blink: The player can teleport to the layer and position of his shadow. (3.1.1.11)
+    * Shadow trail: The player has a time shadow of himself trail behind him. (3.1.2.10)
+    * Shadow blink: The player can teleport to the layer and position of his shadow. (3.1.2.11)
 
 ### 3.1.2 Introduction/Tutorial
 
