@@ -30,20 +30,20 @@ The game needs to include at least one attack and one special ability. This spec
 
 ### 3.1.2 Specifics
 
-* Game beginning (3.1.2.1)
-* Game end (3.1.2.2)
+* 3.1.2.1 Game beginning
+* 3.1.2.2 Game end
 * Interface
-  * Start screen (3.1.2.3)
-  * Pause screen (3.1.2.4)
-* Dialog skip (3.1.2.5)
+  * 3.1.2.3 Start screen
+  * 3.1.2.4 Pause screen 
+* 3.1.2.5 Dialog skip
 * Player abilities
-  * Left/right movement (3.1.2.6)
-  * Jump: The player can jump when grounded. (3.1.2.7)
-  * Basic attack: The player can basic attack targetable objects to damage them. (3.1.2.8)
-  * Layer cycle: The player can cycle through time layers in a single direction, linearly. (3.1.2.9)
+  * 3.1.2.6 Left/right movement
+  * 3.1.2.7 Jump: The player can jump when grounded.
+  * 3.1.2.8 Basic attack: The player can basic attack targetable objects to damage them.
+  * 3.1.2.9 Layer cycle: The player can cycle through time layers in a single direction, linearly.
   * Shadow
-    * Shadow trail: The player has a time shadow of himself trail behind him. (3.1.2.10)
-    * Shadow blink: The player can teleport to the layer and position of his shadow. (3.1.2.11)
+    * 3.1.2.10 Shadow trail: The player has a time shadow of himself trail behind him.
+    * 3.1.2.11 Shadow blink: The player can teleport to the layer and position of his shadow.
 
 ### 3.1.3 Introduction/Tutorial
 
@@ -67,21 +67,21 @@ This game will be released to both the Android and the iOS markets. This will al
 
 ## 3.2 Semester Milestone
 
-After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers to be defeated and the Master Watcher who will represent the end boss. (3.2.1)
+3.2.1 After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers to be defeated and the Master Watcher who will represent the end boss.
 <br><br>
-The game will be divided into levels, with a different Watcher that is encountered at the end of each level. (3.2.2)
+3.2.2 The game will be divided into levels, with a different Watcher that is encountered at the end of each level.
 <br><br>
-Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game. (3.2.3)
+3.2.3 Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
 <br><br>
-Additionally, the user will have more special abilities and the enemies will be more effective against the user. (3.2.4) <br>
+3.2.4 Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
 
 * Additional Watchers (Inspired by the 7 Virtues)
- * Temperance (3.2.1.1)
- * Chastity (3.2.1.2)
- * Diligence (3.2.1.3)
- * Patience (3.2.1.4)
- * Kindness (3.2.1.5)
- * Humility (3.2.1.6)
+ * 3.2.1.1 Temperance
+ * 3.2.1.2 Chastity
+ * 3.2.1.3 Diligence
+ * 3.2.1.4 Patience
+ * 3.2.1.5 Kindness
+ * 3.2.1.6 Humility
 
 
 # 4 Traceability
