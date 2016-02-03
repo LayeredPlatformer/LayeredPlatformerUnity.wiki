@@ -1,3 +1,5 @@
+Version **1.0**
+
 # 1 General Information
 
 ## 1.1 Project Overview
@@ -9,8 +11,6 @@ The game will be developed as a 2D platformer game with an additional depth aspe
 ## 1.2 Requirements Document Scope
 
 This Requirements Document outlines the Business Requirements, Functional Requirements, and Traceability for the this project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
-
-
 
 # 2 Business Requirements
 
@@ -86,4 +86,3 @@ This game will be released to both the Android and the iOS markets. This will al
 In order to track the implementation of the requirements, the detailed requirements will be added to Trello, which is an app that monitors the execution of different tasks represented by cards and lists of cards.
 <br><br>
 These cards will be moved through the different lists, providing a timestamp as they are moved. Additional information can be added to each card including comments or screenshots.<br>
-
