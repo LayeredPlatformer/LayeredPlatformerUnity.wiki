@@ -46,11 +46,11 @@ There will be an introduction to the game which teaches the player how to play. 
 ### 3.1.3 Plot Summary
 
 The game tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further.
-<br>
+<br><br>
 This exploration reveals that one of the Watchers has taken it upon himself to alter the original timeline, changing things wherever he goes. The main character follows the Watcher’s clockwork minions into the past (where he will then proceed to fight against them in search of the Watcher responsible for the alterations in the timeline), ultimately coming across the Watcher of Charity. The main character then fights with the watcher.
-<br>
+<br><br>
 As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal.
-<br>
+<br><br>
 ### 3.1.4 Ending Credits
 
 At the end of the game, the ending credits are shown. Afterwards, the start screen loads and the user can choose to play a new game.<br>
