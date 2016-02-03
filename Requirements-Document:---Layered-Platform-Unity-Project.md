@@ -65,11 +65,15 @@ At the end of the game, the ending credits are shown. Afterwards, the start scre
 
 This game will be released to both the Android and the iOS markets. This will allow a variety of users to download and enjoy playing the game.<br>
 
-
-
 ## 3.2 Semester Milestone
 
-After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers (3.2.1) to be defeated and the Master Watcher who will represent the end boss. The game will be divided into levels (3.2.2), with a different Watcher that is encountered at the end of each level. Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game. Additionally, the user will have more special abilities and the enemies will be more effective against the user. (3.2.3) <br>
+After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers (3.2.1) to be defeated and the Master Watcher who will represent the end boss.
+<br><br>
+The game will be divided into levels (3.2.2), with a different Watcher that is encountered at the end of each level. 
+<br><br>
+Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
+<br><br>
+Additionally, the user will have more special abilities and the enemies will be more effective against the user. (3.2.3) <br>
 
 * Additional Watchers (Inspired by the 7 Virtues)
  * Temperance (3.2.1.1)
