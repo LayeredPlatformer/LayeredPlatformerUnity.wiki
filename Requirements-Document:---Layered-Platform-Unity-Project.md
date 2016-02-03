@@ -16,8 +16,6 @@ This Requirements Document outlines the Business Requirements, Functional Requir
 
 The Layered Platformer project will release a mobile game. This game will be released to both the Android and iOS app stores. <br>
 
-
-
 # 3 Functional Requirements
 
 ## 3.1 Minimum Viable Product
@@ -68,12 +66,7 @@ This game will be released to both the Android and the iOS markets. This will al
 ## 3.2 Semester Milestone
 
 3.2.1 After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers to be defeated and the Master Watcher who will represent the end boss.
-<br><br>
-3.2.2 The game will be divided into levels, with a different Watcher that is encountered at the end of each level.
-<br><br>
-3.2.3 Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
-<br><br>
-3.2.4 Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
+<br>
 
 * Additional Watchers (Inspired by the 7 Virtues)
  * 3.2.1.1 Temperance
@@ -83,6 +76,11 @@ This game will be released to both the Android and the iOS markets. This will al
  * 3.2.1.5 Kindness
  * 3.2.1.6 Humility
 
+3.2.2 The game will be divided into levels, with a different Watcher that is encountered at the end of each level.
+<br><br>
+3.2.3 Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
+<br><br>
+3.2.4 Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
 
 # 4 Traceability
 In order to track the implementation of the requirements, the detailed requirements will be added to Trello, which is an app that monitors the execution of different tasks represented by cards and lists of cards.
