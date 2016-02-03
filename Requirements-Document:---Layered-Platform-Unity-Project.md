@@ -41,11 +41,11 @@ In order for the product to be released to the market, it needs to be a complete
     * Shadow trail: The player has a time shadow of himself trail behind him. (3.1.2.10)
     * Shadow blink: The player can teleport to the layer and position of his shadow. (3.1.2.11)
 
-### 3.1.2 Introduction/Tutorial
+### 3.1.3 Introduction/Tutorial
 
 There will be an introduction to the game which teaches the player how to play. It will provide an overview for the different controls in the game.<br>
 
-### 3.1.3 Plot Summary
+### 3.1.4 Plot Summary
 
 The game tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further.
 <br><br>
@@ -53,11 +53,11 @@ This exploration reveals that one of the Watchers has taken it upon himself to a
 <br><br>
 As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal.
 <br><br>
-### 3.1.4 Ending Credits
+### 3.1.5 Ending Credits
 
 At the end of the game, the ending credits are shown. Afterwards, the start screen loads and the user can choose to play a new game.<br>
 
-### 3.1.5 Cross-Platform
+### 3.1.6 Cross-Platform
 
 This game will be released to both the Android and the iOS markets. This will allow a variety of users to download and enjoy playing the game.<br>
 
