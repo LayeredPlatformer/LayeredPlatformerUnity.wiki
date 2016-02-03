@@ -39,7 +39,7 @@ In order for the product to be released to the market, it needs to be a complete
     * Shadow trail: The player has a time shadow of himself trail behind him. (3.1.1.10)
     * Shadow blink: The player can teleport to the layer and position of his shadow. (3.1.1.11)
 
-### 3.1.2 Introduction
+### 3.1.2 Introduction/Tutorial
 
 There will be an introduction to the game which teaches the player how to play. It will provide an overview for the different controls in the game.<br>
 
