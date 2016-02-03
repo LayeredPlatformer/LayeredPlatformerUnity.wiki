@@ -63,20 +63,20 @@ This game will be released to both the Android and the iOS markets. This will al
 
 
 
-# 4 Semester Milestone
+### 3.2 Semester Milestone
 
-After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers (4.1) to be defeated and the Master Watcher who will represent the end boss. The game will be divided into levels (4.2), with a different Watcher that is encountered at the end of each level. Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game. Additionally, the user will have more special abilities and the enemies will be more effective against the user. (4.3) <br>
+After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers (3.2.1) to be defeated and the Master Watcher who will represent the end boss. The game will be divided into levels (3.2.2), with a different Watcher that is encountered at the end of each level. Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game. Additionally, the user will have more special abilities and the enemies will be more effective against the user. (3.2.3) <br>
 
 * Additional Watchers (Inspired by the 7 Virtues)
- * Temperance (4.1.1)
- * Chastity (4.1.2)
- * Diligence (4.1.3)
- * Patience (4.1.4)
- * Kindness (4.1.5)
- * Humility (4.1.6)
+ * Temperance (3.2.1.1)
+ * Chastity (3.2.1.2)
+ * Diligence (3.2.1.3)
+ * Patience (3.2.1.4)
+ * Kindness (3.2.1.5)
+ * Humility (3.2.1.6)
 
 
-# 5 Traceability
+# 4 Traceability
 In order to track the implementation of the requirements, the detailed requirements will be added to Trello, which is an app that monitors the execution of different tasks represented by cards and lists of cards.
 <br><br>
 These cards will be moved through the different lists, providing a timestamp as they are moved. Additional information can be added to each card including comments or screenshots.<br>
