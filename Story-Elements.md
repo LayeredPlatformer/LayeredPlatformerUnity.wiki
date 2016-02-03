@@ -68,14 +68,14 @@ Abominations are what happen when you take living things and force them into clo
 
 ## Abilities ideas (feel free to suggest more)
 
--Add combos and power to attacks
--Grab enemies to either throw them or blink with them
--From the maker of the robots, you could get the ability to hack and control the robots, but only one at a time. They then remain inactive after you release them, so you can climb them or they keep a switch pressed or whatever.
--Wall jump
--Double/Triple jump
--Hover/Float
--Teleport to somewhere else on the screen (has a hefty use cost or recharge time, and doesn't work everywhere)
--Pause/slow time
--Haste
+-Add combos and power to attacks  
+-Grab enemies to either throw them or blink with them  
+-From the maker of the robots, you could get the ability to hack and control the robots, but only one at a time. They then remain inactive after you release them, so you can climb them or they keep a switch pressed or whatever.  
+-Wall jump  
+-Double/Triple jump  
+-Hover/Float  
+-Teleport to somewhere else on the screen (has a hefty use cost or recharge time, and doesn't work everywhere)  
+-Pause/slow time  
+-Haste  
 
 ### This is the main stuff as it stands at present, from my perspective. If I've missed anything, go ahead and add it.
