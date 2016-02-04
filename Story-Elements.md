@@ -55,15 +55,15 @@ When we say that the main antagonists of the game are an “alien invasion” I 
 
 Instead, think of the invasion like the Watchers themselves are the alien invaders. Alien invaders with far more advanced technology and the ability to travel around through space and time. As such, defeating the other Watchers is fighting off the invaders. They must be fought off in all the different time-periods in order to restore the proper balance to the timestream. There a few main enemy types I can think of:
 
-Watchers
+Watchers - 
 There are seven of these beings (including you), plus the master which mean seven total bosses to fight. Though I don’t think it will ever be written or said anywhere, I like the idea of modeling the Watchers (and to a lesser extent, their levels/sections of the game) on the seven virtues/seven deadly sins. In other words, each of the watchers would represent one of the virtues, but now that they’ve become evil they represent one of the seven deadly sins instead. Let me stress: We won’t tell the players this, and we won’t call them “greed” or anything. We’ll just use it as an internal desigin doctrine to give the game some depth it might not otherwise have.
 
 This might just mean a different color scheme, and it also might relate to the damage each one of them is doing in the timestream (for example, Greed might be stealing things while Wrath starts a war, etc). Each of the Seven Watchers (including you) has a distinct ability, which they use extensively in their bossfight. Defeating them allows you to take that ability for yourself. The Master, Aion, is the only other being who has all of the abilities, which makes him by far the most dangerous.
 
-Clockwork Servants (Not a final name)
+Clockwork Servants (Not a final name) - 
 The Watchers have much work to do in maintaining the timestream, far more than eight people can do. As such, the Watcher of Diligence invented these clockwork beings to do the mundane tasks that were required. They’re the grunts. They appear as steampunk-esque robots in the shapes of animals or humans (vaguely), with gears as a prominent theme. Clockwork servants are not smart or powerful, though they’re very easy to make. As they’re broken, they probably fall apart into piles of gears and other clock parts.
 
-Abominations
+Abominations - 
 Abominations are what happen when you take living things and force them into clockwork servants. Most animals and even people can be changed in this way, with gears and other machine parts grafted onto their bodies. These beings have the intelligence of their former selves, and significantly added strength from the clockwork parts. They’re the more dangerous foes our protagonist will be facing, below boss level.
 
 ## Abilities ideas (feel free to suggest more)
