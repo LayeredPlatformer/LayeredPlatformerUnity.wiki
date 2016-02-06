@@ -81,8 +81,3 @@ This game will be released to both the Android and the iOS markets. This will al
 3.2.3 Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
 <br><br>
 3.2.4 Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
-
-# 4 Traceability
-In order to track the implementation of the requirements, the detailed requirements will be added to Trello, which is an app that monitors the execution of different tasks represented by cards and lists of cards.
-<br><br>
-These cards will be moved through the different lists, providing a timestamp as they are moved. Additional information can be added to each card including comments or screenshots.<br>
