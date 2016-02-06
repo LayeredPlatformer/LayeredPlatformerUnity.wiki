@@ -10,7 +10,7 @@ The game will be developed as a 2D platformer game with an additional depth aspe
 
 ## 1.2 Requirements Document Scope
 
-This Requirements Document outlines the Business Requirements, Functional Requirements, and Traceability for the this project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
+This Requirements Document outlines the Business Requirements, Functional Requirements, and Traceability for this project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
 
 # 2 Business Requirements
 
