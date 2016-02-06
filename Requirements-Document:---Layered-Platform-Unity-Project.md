@@ -8,41 +8,40 @@ The game will be developed as a 2D platformer game with an additional depth aspe
 
 ## 2 Requirements Document Scope
 
-This Requirements Document outlines the Business Requirements, Functional Requirements, and Traceability for this project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
+This Requirements Document outlines the Functional Requirements, and Traceability for this project. It also describes a Minimum Viable Product and a Semester Milestone goal.<br>
 
-## 3 Business Requirements
+## 3 Minimum Viable Product
 
-The Layered Platformer project will release a mobile game. This game will be released to both the Android and iOS app stores. <br>
-
-## 4 Minimum Viable Product
-
-### 4.1 Summary
+### 3.1 Summary
 
 In order for the product to be released to the market, it needs to be a complete game. This means that there needs to be a specific beginning and end to the game. There will be a normal game interface, which includes a start screen and a pause screen. There needs to be user controls, which correctly control the movement, attacks, and special abilities of the character.
 <br><br>
 The game needs to include at least one attack and one special ability. This special ability will be the ability to switch between the different layers. The game needs to be able to pause. There will be dialogue telling the story that the game develops. There needs to be functionality to be able to skip different dialogue screens.<br>
 
-### 4.2 Story components
-  * 4.2.1 Game beginning
-  * 4.2.2 Game ending
-### 4.3 Interface
-  * 4.3.1 Start screen
-  * 4.3.2 Pause screen 
-  * 4.3.3 Dialog skip
-### 4.4 Player abilities
-  * 4.4.1 Left/right movement
-  * 4.4.2 Jump: The player can jump when grounded.
-  * 4.4.3 Basic attack: The player can basic attack targetable objects to damage them.
-  * 4.4.4 Layer cycle: The player can cycle through time layers in a single direction, linearly.
-### 4.5 Shadow
-  * 4.5.1 Shadow trail: The player has a time shadow of himself trail behind him.
-  * 4.5.2 Shadow blink: The player can teleport to the layer and position of his shadow.
+### 3.2 Story components
+* 3.2.1 Game beginning
+* 3.2.2 Game ending
 
-### 4.6 Introduction/Tutorial
+### 3.3 Interface
+* 3.3.1 Start screen
+* 3.3.2 Pause screen 
+* 3.3.3 Dialog skip
+
+### 3.4 Player abilities
+* 3.4.1 Left/right movement
+* 3.4.2 Jump: The player can jump when grounded.
+* 3.4.3 Basic attack: The player can basic attack targetable objects to damage them.
+* 3.4.4 Layer cycle: The player can cycle through time layers in a single direction, linearly.
+
+### 3.5 Shadow
+* 3.5.1 Shadow trail: The player has a time shadow of himself trail behind him.
+* 3.5.2 Shadow blink: The player can teleport to the layer and position of his shadow.
+
+### 3.6 Introduction/Tutorial
 
 There will be an introduction to the game which teaches the player how to play. It will provide an overview for the different controls in the game.<br>
 
-### 4.7 Plot Summary
+### 3.7 Plot Summary
 
 The game tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further.
 <br><br>
@@ -50,29 +49,34 @@ This exploration reveals that one of the Watchers has taken it upon himself to a
 <br><br>
 As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal.
 <br><br>
-### 4.8 Ending Credits
+### 3.8 Ending Credits
 
 At the end of the game, the ending credits are shown. Afterwards, the start screen loads and the user can choose to play a new game.<br>
 
-### 4.9 Cross-Platform
+### 3.9 Cross-Platform
 
 This game will be released to both the Android and the iOS markets. This will allow a variety of users to download and enjoy playing the game.<br>
 
-## 5 Semester Milestone
+## 4 Semester Milestone
 
 After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers to be defeated and the Master Watcher who will represent the end boss.
 <br>
 
-### 5.1 Additional Watchers (Inspired by the 7 Virtues)
- * 5.1.1 Temperance
- * 5.1.2 Chastity
- * 5.1.3 Diligence
- * 5.1.4 Patience
- * 5.1.5 Kindness
- * 5.1.6 Humility
+### 4.1 Additional Watchers (Inspired by the 7 Virtues)
+* 4.1.1 Temperance
+* 4.1.2 Chastity
+* 4.1.3 Diligence
+* 4.1.4 Patience
+* 4.1.5 Kindness
+* 4.1.6 Humility
 
-### 5.2 The game will be divided into levels, with a different Watcher that is encountered at the end of each level.
+### 4.2 New levels
+The game will be divided into levels, with a different Watcher that is encountered at the end of each level.
 <br><br>
-### 5.3 Different layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
+### 4.3 Extra layers
+New layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
 <br><br>
-### 5.4 Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
+### 4.4 More special abilities
+Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
+
+
