@@ -31,41 +31,47 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
  * The player can jump when grounded.
 * 3.2.3 Basic attack
  * The player can attack enemies with a basic short range and a basic long range attack.  These attacks will both be untargeted attacks that damage enemies within a certain radius.
-* 3.2.4 LayerJump
+
+#### 3.3 Time Layers
+* 3.3.1 There are three layers
+ * While the level may not always show all three layers, there will not be more than three or less than one layer at any time.
+* 3.3.2 Each layer represents a time period
+ * These time periods are Ice Age, Industrial, and Apocalyptic.  The details of these time periods are beyond the scope of this document.
+* 3.3.3 Layers are translucent
+ * Future time period layers are visible as low opacity overlays over the current layer
+* 3.3.4 LayerJump
  * The player can cycle through time layers using the "LayerJump" ability.
 
-#### 3.3 Shadow
-* 3.3.1 Shadow trail
+#### 3.4 Shadow
+* 3.4.1 Shadow trail
  * The player has a time shadow that trails behind his or her onscreen character.
-* 3.3.2 ShadowBlink
+* 3.4.2 ShadowBlink
  * The player can teleport to the layer and position of the shadow using the "ShadowBlink" ability.
 
-#### 3.4 Introduction Level
-* 3.4.1 Plot introduction
- * This level will introduce major characters and the basic premise of the game's plot
-* 3.4.2 Control tutorial
- * This level will teach the player how to use the controls and how to meet their objectives.
+#### 3.5 Introduction Level
+* 3.5.1 Plot introduction
+ * This level will introduce major characters and the basic premise of the game's plot (as described in 3.7)
+* 3.5.2 Control tutorial
+ * This level will teach the player how to use the controls and how to meet basic objectives, such as pushing buttons.
 
-#### 3.5 Full Level
-* 3.5.1 Minor enemies
+#### 3.6 Full Level
+* 3.6.1 Minor enemies
  * This level will contain many minor enemies for the player to defeat
-* 3.5.2 Puzzles
- * This level will have several puzzles for players to solve using the 
+* 3.6.2 Puzzles
+ * This level will have a few puzzles for players to solve using the main player abilities.
 
-#### 3.6 Plot Summary
+#### 3.7 Plot Summary
 
-The game tells the story of a group of people who are Watchers, beings whose purpose it is to protect the sanctity of time. The main character of the game is an apprentice to the Master Watcher. This apprentice sees something wrong on the planet Earth and begins to explore further.
+This game tells the story of a group of Watchers (beings that protect the sanctity of time.) The playable character and protagonist is an apprentice to the Master Watcher. This apprentice sees something wrong with the timeline on the planet Earth and decides to investigate.
 <br><br>
-This exploration reveals that one of the Watchers has taken it upon himself to alter the original timeline, changing things wherever he goes. The main character follows the Watcher’s clockwork minions into the past (where he will then proceed to fight against them in search of the Watcher responsible for the alterations in the timeline), ultimately coming across the Watcher of Charity. The main character then fights with the watcher.
-<br><br>
-As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal.
+This investigation reveals that the Watcher named Charity has altered the original timeline for selfish reasons. The apprentice follows the rogue Watcher’s clockwork minions into the past, defeats them, and encounters Charity herself. The apprentice defeats Charity and restores the timeline to its correct state.
 <br><br>
 
-#### 3.7 Cross-Platform
+#### 3.8 Cross-Platform
 
-* 3.7.1 Android
+* 3.8.1 Android
  * This game will run on Google's Android platform and be released on the Google Play store.
-* 3.7.1 iOS
+* 3.8.1 iOS
  * This game will run on Apple's iOS platform and will be released on the Apple App Store.
 
 
