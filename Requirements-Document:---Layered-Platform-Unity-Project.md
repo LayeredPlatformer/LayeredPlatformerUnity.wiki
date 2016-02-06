@@ -62,7 +62,7 @@ This game will be released to both the Android and the iOS markets. This will al
 After the Minimum Viable Product is complete, the team will implement a full story. This story will feature additional Watchers to be defeated and the Master Watcher who will represent the end boss.
 <br>
 
-### 4.1 Additional Watchers (Inspired by the 7 Virtues)
+#### 4.1 Additional Watchers (Inspired by the 7 Virtues)
 * 4.1.1 Temperance
 * 4.1.2 Chastity
 * 4.1.3 Diligence
@@ -70,13 +70,13 @@ After the Minimum Viable Product is complete, the team will implement a full sto
 * 4.1.5 Kindness
 * 4.1.6 Humility
 
-### 4.2 New levels
+#### 4.2 New levels
 The game will be divided into levels, with a different Watcher that is encountered at the end of each level.
 <br><br>
-### 4.3 Extra layers
+#### 4.3 Extra layers
 New layers will be introduced representing different time periods and the user will be able to switch between these layers throughout the game.
 <br><br>
-### 4.4 More special abilities
+#### 4.4 More special abilities
 Additionally, the user will have more special abilities and the enemies will be more effective against the user. <br>
 
 
