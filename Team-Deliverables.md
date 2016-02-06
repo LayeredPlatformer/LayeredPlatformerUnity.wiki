@@ -2,7 +2,7 @@
 
 [Team Deliverable #2: Organization Chart](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki/Organization-Chart) (Due 1/23/16)
 
-[Team Deliverable #3: Requirements Document](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki/Requirements-Document-(Version-1)) (Due 1/30/16)
+[Team Deliverable #3: Requirements Document](https://github.com/LayeredPlatformer/LayeredPlatformerUnity/wiki/Requirements-Document-(Version-2)) (Due 1/30/16)
 
 Team Deliverable #4: Pert & Gantt Charts (Due 2/6/16)
 
