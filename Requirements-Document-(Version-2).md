@@ -8,7 +8,7 @@ The Layered Platformer project’s purpose is to create a mobile game using the 
 <br><br>
 The game will be developed as a 2D platformer game with an additional "layered" depth aspect. This game will be released to the Android and Apple mobile app markets.<br>
 
-## 2 Requirements Document Scope
+## 2 Document Scope
 
 This Requirements Document outlines the Functional Requirements for the Minimum Viable Product and a Semester Milestone goal.<br>
 
@@ -86,17 +86,21 @@ This investigation reveals that the Watcher named Charity has altered the origin
 * 4.1.4 Level theme
  * Each level will be thematically related to its Watcher.  The specifics of these thematic details are beyond the scope of this document.
 
-#### 4.2 List of new Watchers (Inspired by the 7 Virtues)
+#### 4.2 List of Watchers (Inspired by the 7 Virtues)
 
-(Note: Charity is covered in the Minimum Viable Product)
-
-* 4.2.1 Temperance Watcher
-* 4.2.2 Chastity Watcher
-* 4.2.3 Diligence Watcher
-* 4.2.4 Patience Watcher
-* 4.2.5 Kindness Watcher
-* 4.2.6 Humility Watcher
-* 4.2.7 The Master Watcher
-
-
-
+* 4.2.1 Charity Watcher
+ * This Watcher is very similar in abilities and looks to the apprentice watcher.  This watcher has the ShadowBlink ability.
+* 4.2.2 Temperance Watcher
+ * This Watcher is somber and uses its abilities sparingly, but its attack is very strong.
+* 4.2.3 Chastity Watcher
+ * This Watcher is very conservative in appearance, with lots of clothing.  It avoids all contact and has to be chased down to fight.
+* 4.2.4 Diligence Watcher
+ * This Watcher has a very weak attack, but it is also very resistant to damage.  It wins by attacking repeatedly and persistently.
+* 4.2.5 Patience Watcher
+ * This Watcher tries to bait the player into traps and other unfavorable situations rather than directly attacking.
+* 4.2.6 Kindness Watcher
+ * This Watcher's attacks actually enhance the player's abilities, but the enhancements are dangerous.  For example, the player's jumps become too powerful and they accidentally jump off a cliff.
+* 4.2.7 Humility Watcher
+ * This watcher reflects all attacks back to the player.  The player must determine how to make Humility defeat itself.
+* 4.2.8 The Master Watcher
+ * This watcher has a combination of the best attributes of all other watchers.
