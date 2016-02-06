@@ -21,6 +21,8 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
  * This screen appears when a user pauses the game and allows the user to resume or exit the game.
 * 3.1.3 Story screen
  * This screen serves as a mechanism to move along the plot of the story.  This will primarily show dialogue and allow the user to skip it entirely.
+* 3.1.4 Ending Credits
+ * At the end of the game, ending credits are shown. The start screen will then load.
 
 #### 3.2 Player abilities
 * 3.2.1 Left/right movement
@@ -58,15 +60,12 @@ This exploration reveals that one of the Watchers has taken it upon himself to a
 <br><br>
 As the main character wins the fight, he decides to either spare or kill the former ally, at which point the events that Watcher altered revert back to normal.
 <br><br>
-#### 3.7 Ending Credits
 
-At the end of the game, the ending credits are shown. Afterwards, the start screen loads and the user can choose to play a new game.<br>
+#### 3.7 Cross-Platform
 
-#### 3.8 Cross-Platform
-
-* 3.8.1 Android
+* 3.7.1 Android
  * This game will run on Google's Android platform and be released on the Google Play store.
-* 3.8.1 iOS
+* 3.7.1 iOS
  * This game will run on Apple's iOS platform and will be released on the Apple App Store.
 
 
@@ -74,10 +73,12 @@ At the end of the game, the ending credits are shown. Afterwards, the start scre
 
 #### 4.1 New levels
 
-* 4.1.1 There will be 8 total levels
-* 4.1.2 There will be an "End boss" to beat on each new level.
-* 4.1.3 Each end boss will be a Watcher, as described in requirement 4.2
-* 4.1.4 Each level will be thematically related to its Watcher.  The specifics of these thematic details are beyond the scope of this document.
+* 4.1.1 Number of levels
+ * There will be 8 total levels
+* 4.1.2 Final level objective
+ * There will be an "End boss" to beat on each new level. This will be a Watcher, as described in requirement 4.2.
+* 4.1.4 Level theme
+ * Each level will be thematically related to its Watcher.  The specifics of these thematic details are beyond the scope of this document.
 
 #### 4.2 List of new Watchers (Inspired by the 7 Virtues)
 
@@ -90,5 +91,6 @@ At the end of the game, the ending credits are shown. Afterwards, the start scre
 * 4.2.5 Kindness Watcher
 * 4.2.6 Humility Watcher
 * 4.2.7 The Master Watcher
+
 
 
