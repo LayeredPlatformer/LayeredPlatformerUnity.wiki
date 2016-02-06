@@ -21,7 +21,7 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
  * This screen appears when a user pauses the game and allows the user to resume or exit the game.
 * 3.1.3 Story screen
  * This screen serves as a mechanism to move along the plot of the story.  This will primarily show dialogue and allow the user to skip it entirely.
-* 3.1.4 Ending Credits
+* 3.1.4 Ending credits screen
  * At the end of the game, ending credits are shown. The start screen will then load.
 
 #### 3.2 Player abilities
