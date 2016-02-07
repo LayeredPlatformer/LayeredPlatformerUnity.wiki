@@ -1,1 +1,1 @@
-![Organization Chart](OrganizationChart.png)
+[![Organization Chart](OrganizationChart.png)](OrganizationChart.png)
