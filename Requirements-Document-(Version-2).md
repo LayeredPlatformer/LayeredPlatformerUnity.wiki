@@ -89,7 +89,7 @@ This investigation reveals that the Watcher named Charity has altered the origin
 #### 4.2 List of Watchers (Inspired by the 7 Virtues)
 
 * 4.2.1 Charity Watcher
- * This Watcher is very similar in abilities and looks to the apprentice watcher.  This watcher has the ShadowBlink ability.
+ * This Watcher is very similar in abilities and looks to the apprentice Watcher.  This Watcher has the ShadowBlink ability.
 * 4.2.2 Temperance Watcher
  * This Watcher is somber and uses its abilities sparingly, but its attack is very strong.
 * 4.2.3 Chastity Watcher
@@ -101,6 +101,14 @@ This investigation reveals that the Watcher named Charity has altered the origin
 * 4.2.6 Kindness Watcher
  * This Watcher's attacks actually enhance the player's abilities, but the enhancements are dangerous.  For example, the player's jumps become too powerful and they accidentally jump off a cliff.
 * 4.2.7 Humility Watcher
- * This watcher reflects all attacks back to the player.  The player must determine how to make Humility defeat itself.
+ * This Watcher reflects all attacks back to the player.  The player must determine how to make Humility defeat itself.
 * 4.2.8 The Master Watcher
- * This watcher has a combination of the best attributes of all other watchers.
+ * This Watcher has a combination of the best attributes of all other Watchers.
+
+#### 4.3 Story changes
+
+The story's beginning and ending will remain largely unchanged.  The apprentice will investigate earth, find problems, and ultimately restore the timeline to where it should be.
+<br> <br>
+The differences will be in the Watchers.  Instead of one rogue Watcher, there will be 8 total Watchers (described in requirement 4.2).  As the apprentice defeats each Watcher, it becomes apparent that the Watchers are being controlled.  After each Watcher is defeated, they are freed from their slavery and begin to help the apprentice.
+<br><br>
+The final Watcher, the Master Watcher, is discovered to be the evil mastermind.  With the help of the Virtuous 7, the apprentice defeats the Master Watcher to restore the timeline.
