@@ -1,6 +1,7 @@
 Requirements Document Version **2**
 
-# Requirements Document: Layered Platform Unity Project
+# Requirements Document
+#### Layered Platform Unity Project
 
 ## 1 Project Overview
 
