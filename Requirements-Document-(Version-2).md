@@ -62,11 +62,11 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
 * 3.6.2 Puzzles
  * This level will have a few puzzles for players to solve using the main player abilities.
 
-#### 3.7 Plot Summary
+#### 3.7 Story Summary
 
 This game tells the story of a group of Watchers (beings that protect the sanctity of time.) The playable character and protagonist is an apprentice to the Master Watcher. This apprentice sees something wrong with the timeline on the planet Earth and decides to investigate.
 <br><br>
-This investigation reveals that the Watcher named Charity has altered the original timeline for selfish reasons. The apprentice follows the rogue Watcher’s clockwork minions into the past, defeats them, and encounters Charity herself. The apprentice defeats Charity and restores the timeline to its correct state.
+This investigation reveals that the Watcher named Charity has altered the original timeline for selfish reasons. The apprentice follows the rogue Watcher’s "Clockwork Minion" robots into the past, defeats them, and encounters Charity herself. The apprentice defeats Charity and restores the timeline to its correct state.
 <br><br>
 
 #### 3.8 Cross-Platform
@@ -105,14 +105,14 @@ This investigation reveals that the Watcher named Charity has altered the origin
 * 4.2.7 Humility Watcher
  * This Watcher reflects all attacks back to the player.  The player must determine how to make Humility defeat itself.
 * 4.2.8 The Master Watcher
- * This Watcher has a combination of the best attributes of all other Watchers.
+ * This Watcher has a combination of the most powerful attributes of all other Watchers.
 
 #### 4.3 Story changes
 
-The story's beginning and ending will remain largely unchanged.  The apprentice will investigate earth, find problems, and ultimately restore the timeline to where it should be.
+The story's beginning and ending remain largely unchanged.  The apprentice investigates earth, find problems, and ultimately restores the timeline to where it should be.
 <br> <br>
-The differences will be in the Watchers.  Instead of one rogue Watcher, there will be 8 total Watchers (described in requirement 4.2).  As the apprentice defeats each Watcher, it becomes apparent that the Watchers are being controlled.  After each Watcher is defeated, they are freed from their slavery and begin to help the apprentice.
+The difference is in the Watchers.  Instead of one rogue Watcher, there are 8 total Watchers (described in requirement 4.2).  As the apprentice defeats each Watcher, it becomes apparent that the Watchers are being controlled.  As each Watcher is defeated, they are freed from slavery and begin to help the apprentice.
 <br><br>
-The final Watcher, the Master Watcher, is discovered to be the evil mastermind.  With the help of the Virtuous 7, the apprentice defeats the Master Watcher to restore the timeline.
+The final Watcher, the Master Watcher, is revealed to be the evil mastermind.  With the help of the Virtuous Watchers, the apprentice defeats the Master Watcher to restore the timeline.
 
 
