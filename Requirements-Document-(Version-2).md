@@ -1,11 +1,12 @@
 Requirements Document Version **2**
 
 # Requirements Document
-#### Layered Platform Unity Project
+
+Layered Platform Unity Project
 
 ## 1 Project Overview
 
-The Layered Platformer project’s purpose is to create a mobile game using the Unity3D game development tool.
+This project’s purpose is to create a mobile game using the Unity3D game development tool.
 <br><br>
 The game will be developed as a 2D platformer game with an additional "layered" depth aspect. This game will be released to the Android and Apple mobile app markets.<br>
 
@@ -35,11 +36,11 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
 
 #### 3.3 Time Layers
 * 3.3.1 There are three layers
- * While the level may not always show all three layers, there will not be more than three or less than one layer at any time.
+ * The level may not always show all three layers, but there will not be more than three or less than one layer shown at any time.
 * 3.3.2 Each layer represents a time period
  * These time periods are Ice Age, Industrial, and Apocalyptic.  The details of these time periods are beyond the scope of this document.
 * 3.3.3 Layers are translucent
- * Future time period layers are visible as low opacity overlays over the current layer
+ * Future time period layers are visible as low opacity overlays displayed over the current layer
 * 3.3.4 LayerJump
  * The player can cycle through time layers using the "LayerJump" ability.
 
@@ -113,3 +114,5 @@ The story's beginning and ending will remain largely unchanged.  The apprentice 
 The differences will be in the Watchers.  Instead of one rogue Watcher, there will be 8 total Watchers (described in requirement 4.2).  As the apprentice defeats each Watcher, it becomes apparent that the Watchers are being controlled.  After each Watcher is defeated, they are freed from their slavery and begin to help the apprentice.
 <br><br>
 The final Watcher, the Master Watcher, is discovered to be the evil mastermind.  With the help of the Virtuous 7, the apprentice defeats the Master Watcher to restore the timeline.
+
+
