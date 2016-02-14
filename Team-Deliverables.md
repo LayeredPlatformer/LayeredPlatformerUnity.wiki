@@ -6,7 +6,7 @@ Team Deliverable #3: [Requirements Document](https://github.com/LayeredPlatforme
 
 Team Deliverable #4: [Pert Chart](Pert-Chart) & [Gantt Chart](Gantt-Chart) (Due 2/6/16)
 
-Team Deliverable #5: Design Document (Due 2/13/16)
+Team Deliverable #5: [Design Document](Design-Document) (Due 2/13/16)
 
 Team Deliverable #6: Test Plan and Specification (Due 2/20/16)
 
