@@ -32,3 +32,29 @@ This is the screen that will show during actual gameplay. The player will be abl
 1. A pause button at the top right of the screen, which when used transitions the game into the “paused screen” state.
 1. These controls are all overlaid on top of the “game world,” remaining constant in their position and relation to each other as the character moves.
 1. This screen will have a “right/left handed mode”, which switches the position of the joystick and player abilities but maintains everything else.
+
+#### (Requirement 3.1.2) Start screen
+
+(Add image here)
+<br><br>
+This screen is displayed as the game opens, and greets players each time they return to the app. It contains a few different menu options, each of which transitions the user to a different screen, depending on the option selected. These menu buttons should be located at the bottom of the screen, and be sized large enough that they display well even on low-resolution screens. The remained of the screen can contain an image, perhaps a large image of the main character. The menu options required are:
+
+1. New Game: When used, this button immediately creates a new, empty save-state, then transitions the user to the in-game-screen to begin gameplay.
+1. Load Game: When used, this button presents the user with a list of previous save-states created during gameplay. Touching any one of them loads that state and transitions into the in-game-screen to begin gameplay.
+1. Settings: When used, this button transitions the player to a settings window in order to alter the game’s settings.
+
+#### (Requirement 3.1.3) Pause screen
+
+(Add image here)
+
+This screen appears whenever the game is paused. When activated, all actions, time, and gameplay is suspended, removing all the interface items of the in-game-screen. This screen applies a simple blurring effect to the game in progress, allowing players to see their progress while simultaneously focusing on the menu options available to them in this screen. Game music and sounds will suspend while the game is paused. The options available to a player on the paused screen are:
+
+1. Resume: Exits the pause screen and returns to the in-game-screen at exactly the point the player was in when gameplay was suspended.
+1. Settings: Transitions into the settings screen without ending suspended gameplay. In this way, the player can alter game settings while playing. When they are done changing their settings, the player will return to this screen instead of the main menu.
+1. Save and Quit: When used, this option saves the current save state, then ends gameplay and returns the player to the main menu. Unlike the settings screen, a player who uses this button must re-load the game, they cannot resume play immediately from the transitioned screen.
+
+#### (Requirement 3.1.4) Story screen
+
+(Add image here)
+
+The story screen is a narrative device for the game, allowing narration, dialogue, and other text to play. When this screen opens, a blur effect is applied to the current gameplay window, similar to the effect that appears during the pause screen. Like the pause screen, game progression is suspended until the user exits this screen. This screen must contain the following items:
