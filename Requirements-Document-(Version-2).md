@@ -80,6 +80,18 @@ This investigation reveals that the Watcher named Charity has altered the origin
 * 3.8.1 iOS
  * This game will run on Apple's iOS platform and will be released on the Apple App Store.
 
+#### 3.9 Assets
+
+ * 3.9.1 Terrain
+  * Each layer will have a unique set of terrain images which are used as the ground for the player and enemies.
+ * 3.9.2 Player
+  * The player will have associated images and animations
+ * 3.9.3 Enemies
+  * Enemies will have associated images and animations
+ * 3.9.4 Background
+  * Each layer will have a corresponding background image (to help keep layers distinct in a user's mind).
+ * 3.9.5 Music
+  * Each layer on each level will have music associated with it.
 
 ## 4 Semester Milestone
 
