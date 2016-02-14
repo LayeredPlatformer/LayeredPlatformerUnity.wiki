@@ -5,7 +5,7 @@ Layered Platform Unity Project
 ## Document Scope
 This Design Document provides design guidance for the the full project (both Minimum Viable Product and a Semester Milestone goal). The team will use the guidance in this document to produce a product that meets the standards described in the Requirements Document for this project.
 <br><br>
-Each design section is referenced by its corresponding requirement number.  This document uses [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
+Each design section is referenced by its corresponding requirement number.  This document references [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
 
 ## Screens
 This game will have several distinct screens. Each of these screens has a distinct UI, though the design (fonts, etc) should be consistent between screens.
