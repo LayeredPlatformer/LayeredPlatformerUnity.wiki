@@ -72,3 +72,27 @@ Once the text has scrolled off the screen or the user presses the “skip” but
 This screen displays once gameplay is complete. In addition to scrolling text containing the game creators and contributors, an image displays in the background, and music plays over the scrolling text. Tapping the screen twice skips the credits. Either when the credits are skipped or they finish scrolling, the game transitions to the main menu.
 
 ## Player Attributes
+
+* (Requirement 3.2.1) Left/right movement:This movement will be comparable to left/right movement capabilities in standard 2D platformers. Players indicate which direction they wish to move by holding down a touchable button on their device, and the character walks or runs along in that direction at a constant velocity so long as the character is not obstructed.
+* (Requirement 3.2.2) Jump: When on the ground, the player may jump, causing them to travel in an upward arc, maintaining momentum from the speed of their travel at the time of the jump. If they were not moving forward, the jump will carry them straight upward. As in similar platformers, the character can change-course somewhat in midair, though this ability is still bounded by their velocity when they began a jump.
+* (Requirement 3.2.3) Basic attacks: The player can attack enemies with a basic short range and a basic long range attack. These attacks will both be untargeted attacks that damage enemies within a certain radius. Once an attack has been initiated, another cannot be made until the animation finishes. Collision detection will be used to gauge whether an attack overlapped an enemy’s space. If an overlap is achieved, a different animation will play indicating a successful hit, and the enemy’s pool of hit points will be reduced by the amount of the attack.
+* (Requirement 3.2.4) Health: The player has a finite pool of health that will display on the user interface. This pool can be replenished by locating items throughout the map to replenish it. The health state is retained when loading from a saved-state. When the player’s health is reduced to zero, the character’s death animation will occur, and the player will be forced to start gameplay from their most recently discovered checkpoint
+* (Requirement 4.3.1) Special Abilities: As the game progresses, the character will obtain new abilities that the player can use. A new button will appear in the In-game screen, indicating that the player can use it. Each ability will each be cooldown based, meaning that after using an ability, the player must wait a set minimum time before being able to use the ability again. The buttons will indicate when an ability is ready to be used.
+
+## Time Layers
+
+* (Requirement 3.3.1) There are three layers: These layers can be thought of as multiple two-dimensional “slices” which exist in parallel at all times.The level may not always show all three layers, but there will not be more than three or less than one layer shown at any time.
+* (Requirement 3.3.2) Each layer represents a time period: These time periods are Ice Age, Industrial, and Apocalyptic. These periods will affect the color scheming of the age, the shapes used, the enemies that are encountered, and each era will have a consistent theme.
+* (Requirement 3.3.3) Layers are translucent: Future time period layers are visible as low opacity overlays displayed over the current layer. Past layers are visible in the background and scroll along with the current layer as the player moves. 
+* (Requirement 3.3.4) LayerJump: The player may move between these layers with the LayerJump ability. This ability comes immediately to the player and is a core gameplay aspect. It is expected the player will rely on this ability to solve many of the problems they encounter during gameplay. The player will only be able to LayerJump to a different layer if the place they are attempting to jump to is not an obstacle.
+
+## Shadow
+
+* (Requirement 3.4.1) Shadow trail: The player will have a time shadow that will indicate where the character was exactly a few seconds prior to their current state. This shadow will be a translucent image of the player, and it will be untargetable to enemies. Anything that collides with the shadow that would normally affect the character will have no effect.
+* (Requirement 3.4.2) ShadowBlink: The player can teleport to the layer and position of the shadow using the ShadowBlink ability, replacing the shadow. After a few seconds has occurred, a new shadow forms.
+
+## Introduction Level
+
+* (Requirement 3.5.1) Plot introduction: This level will introduce the main character and the basic premise of the game's plot (as described in Requirement 3.7). This part of the story should provide a player with enough understanding of what’s going on without boring them or filling their screen with more text than they want to read.
+* (Requirement 3.5.2) Control tutorial: This level will teach the player how to use the controls and how to meet basic objectives, such as pushing buttons. It will require the player solve puzzles by jumping between layers and using their ShadowBlink ability. It will also contain an enemy for the player to fight or avoid.
+
