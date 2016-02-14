@@ -16,14 +16,16 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
 
 ## 3 Minimum Viable Product
 
-#### 3.1 Special screens
-* 3.1.1 Start screen
+#### 3.1 Screens
+* 3.1.1 In-game Screen
+ * This is the main screen where the game is played.  It shows the player, controls, etc.
+* 3.1.2 Start screen
  * This screen allows the user to start and exit a game
-* 3.1.2 Pause screen
+* 3.1.3 Pause screen
  * This screen appears when a user pauses the game and allows the user to resume or exit the game.
-* 3.1.3 Story screen
+* 3.1.4 Story screen
  * This screen serves as a mechanism to move along the plot of the story.  This will primarily show dialogue and allow the user to skip it entirely.
-* 3.1.4 Ending credits screen
+* 3.1.5 Ending credits screen
  * At the end of the game, ending credits are shown. The start screen will then load.
 
 #### 3.2 Player abilities
