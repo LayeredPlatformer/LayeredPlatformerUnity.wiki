@@ -96,3 +96,23 @@ This screen displays once gameplay is complete. In addition to scrolling text co
 * (Requirement 3.5.1) Plot introduction: This level will introduce the main character and the basic premise of the game's plot (as described in Requirement 3.7). This part of the story should provide a player with enough understanding of what’s going on without boring them or filling their screen with more text than they want to read.
 * (Requirement 3.5.2) Control tutorial: This level will teach the player how to use the controls and how to meet basic objectives, such as pushing buttons. It will require the player solve puzzles by jumping between layers and using their ShadowBlink ability. It will also contain an enemy for the player to fight or avoid.
 
+## Level One
+
+* (Requirement 3.6.1) Minor enemies: This level will contain many minor enemies for the player to defeat. Their number will increase over time, and their placement will become more strategic in order to create difficulty over time and encourage the player to develop a greater mastery over game mechanics.
+* (Requirement 3.6.2) Puzzles: This level will have a few puzzles for players to solve using the main player abilities. For example, the level might contain areas that cannot be passed on the starting layer, and require the player to travel between layers in order to progress.
+
+## Game Assets
+
+* (Requirement 3.9.1) Terrain: Each layer will have a unique set of terrain images that will be used as the ground that the player and enemies. The terrain will be made of repeatable tiles that have collision detectors so that neither the player nor enemies can move through them. These tiles will be used in level building. In order to add to the uniqueness of each layer, the terrain will follow given color and shape schemes.
+ * Ice Age: The colors used in the Ice Age layer will be blues and whites. The shapes used will be primarily triangles and jagged edges.
+ * Industrial: The colors used in the Industrial layer will be browns and yellows. The shapes used will primarily be squares and hard edges.
+ * Apocalyptic: The colors used in the Apocalyptic layer will be greys and blacks. The shapes used will primarily be circles and rounded edges.
+* (Requirement 3.9.2) Player Sprite: The player sprite will have a single sprite for when the character is standing still. There will also be a sprite sheet for each animation, including running, jumping, attacking, dying, and using abilities. Each animation will also have corresponding sound effects.
+* (Requirement 3.9.3) Enemy Sprites: Each enemy will also have a sprite, as well as using sprite sheets for each animation, including movement, attacks and death. Each animation will also have corresponding sound effects. Each enemy will also follow the shape and color scheme of the layer they belong.
+* (Requirement 3.9.4) Background: Each layer will also have a corresponding background. The character and enemies don’t interact with the background. It will be there to help the player recognize which layer they are in.
+* (Requirement 3.9.5) Music: There will be music for each layer while the player is in game. The music will reflect the era that the character is currently in, and it will share musical themes between layers of the same level. As the character changes layers, the music of the current layer will fade out as the music of the new layer is introduced. There will also be music for the start screen and credits screen.
+
+## Enemies
+
+* (Requirement 3.10.1) Basic Enemies: Each layer will have a unique set of enemies. They will each have a simple attack that reduces the player’s health upon contact with the character. Direct contact between the character and enemies also reduces the player’s health. Basic enemies will also have a small amount of health. Their remaining health will be displayed based on how damaged they appear. As an enemy takes damage, modifications are made to their sprite to show the player that the enemy has taken damage. When their health is reduced to zero, a death animation will play and the enemy will be removed from game. Each enemy will also have a simple pattern of movement and attack.
+* (Requirement 3.10.2) Charity: Charity will be the boss at the end of level one. Charity has the attributes of basic enemies, except she will have more intelligent patterns of movement and attack, as well as more health. She will also have the ShadowBlink ability, which she will use as an attempt to avoid incoming attacks.
