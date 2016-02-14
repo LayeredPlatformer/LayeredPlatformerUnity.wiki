@@ -58,3 +58,17 @@ This screen appears whenever the game is paused. When activated, all actions, ti
 (Add image here)
 
 The story screen is a narrative device for the game, allowing narration, dialogue, and other text to play. When this screen opens, a blur effect is applied to the current gameplay window, similar to the effect that appears during the pause screen. Like the pause screen, game progression is suspended until the user exits this screen. This screen must contain the following items:
+
+1. Two places for images, one on each side. These show portraits for the character you’re talking to, and your own character.
+1. An auto scrolling text area in the center.  Pressing the text area causes the scroll speed to increase, but does not skip it. 
+1. A “skip” button below the text area. This causes the user to leave the story screen and return to the in-game screen immediately.
+
+Once the text has scrolled off the screen or the user presses the “skip” button, the game transitions back into the in-game-screen and in-game time resumes.
+
+#### (Requirement 3.1.5) Ending credits screen
+
+(Add image here)
+
+This screen displays once gameplay is complete. In addition to scrolling text containing the game creators and contributors, an image displays in the background, and music plays over the scrolling text. Tapping the screen twice skips the credits. Either when the credits are skipped or they finish scrolling, the game transitions to the main menu.
+
+## Player Attributes
