@@ -28,13 +28,15 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
 * 3.1.5 Ending credits screen
  * At the end of the game, ending credits are shown. The start screen will then load.
 
-#### 3.2 Player abilities
+#### 3.2 Player abilities and attributes
 * 3.2.1 Left/right movement
  * This movement will be comparable to left/right movement abilities in standard 2D platformers
 * 3.2.2 Jump
  * The player can jump when grounded.
 * 3.2.3 Basic attack
  * The player can attack enemies with a basic short range and a basic long range attack.  These attacks will both be untargeted attacks that damage enemies within a certain radius.
+* 3.2.4 Health
+ * The player has finite "health".  When this health runs out, the player will die and return to the most recent game checkpoint.
 
 #### 3.3 Time Layers
 * 3.3.1 There are three layers
@@ -109,7 +111,12 @@ This investigation reveals that the Watcher named Charity has altered the origin
 * 4.2.8 The Master Watcher
  * This Watcher has a combination of the most powerful attributes of all other Watchers.
 
-#### 4.3 Story changes
+### 4.3 Player changes
+
+ * 4.3.1 Special Abilities
+  * As the player progresses through levels, they will pick up additional special abilities (such as the ability to temporarily freeze time).  These special abilities are not yet fully determined and are beyond the scope of this document.
+
+#### 4.4 Story changes
 
 The story's beginning and ending remain largely unchanged.  The apprentice investigates earth, find problems, and ultimately restores the timeline to where it should be.
 <br> <br>
