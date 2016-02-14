@@ -7,7 +7,7 @@ This Design Document provides design guidance for the the full project (both Min
 <br><br>
 Each design section is referenced by its corresponding requirement number.  This document uses Version 2 of the Requirements Document.
 
-##Screens
+## Screens
 This game will have several distinct screens. Each of these screens has a distinct UI, though the design (fonts, etc) should be consistent between screens.
 <br><br>
 The behavior of this game can be represented as a state machine, with several screens representing these distinct states. The game will be in one state at a time, and transitions between these states are governed by a set of finite behaviors. The possible path through the use of this app is as follows:
@@ -16,7 +16,7 @@ The behavior of this game can be represented as a state machine, with several sc
 
 The screens above are now described in detail, along with mock-up designs created using stock images.
 
-#### (Requirement 3.1.1) In-game screen 
+#### (Requirement 3.1.1) In-game Screen 
 
 ![In-game Screen](InGameScreen.png)
 
@@ -29,7 +29,7 @@ This is the screen that will show during actual gameplay. The player will be abl
 1. These controls are all overlaid on top of the “game world,” remaining constant in their position and relation to each other as the character moves.
 1. This screen will have a “right/left handed mode”, which switches the position of the joystick and player abilities but maintains everything else.
 
-#### (Requirement 3.1.2) Start screen
+#### (Requirement 3.1.2) Start Screen
 
 ![Start Screen](StartScreen.png)
 
@@ -39,7 +39,7 @@ This screen is displayed as the game opens, and greets players each time they re
 1. Load Game: When used, this button presents the user with a list of previous save-states created during gameplay. Touching any one of them loads that state and transitions into the in-game-screen to begin gameplay.
 1. Settings: When used, this button transitions the player to a settings window in order to alter the game’s settings.
 
-#### (Requirement 3.1.3) Pause screen
+#### (Requirement 3.1.3) Pause Screen
 
 ![Pause Screen](PauseScreen.png)
 
@@ -49,7 +49,7 @@ This screen appears whenever the game is paused. When activated, all actions, ti
 1. Settings: Transitions into the settings screen without ending suspended gameplay. In this way, the player can alter game settings while playing. When they are done changing their settings, the player will return to this screen instead of the main menu.
 1. Save and Quit: When used, this option saves the current save state, then ends gameplay and returns the player to the main menu. Unlike the settings screen, a player who uses this button must re-load the game, they cannot resume play immediately from the transitioned screen.
 
-#### (Requirement 3.1.4) Story screen
+#### (Requirement 3.1.4) Story Screen
 
 ![Story Screen](StoryScreen.png)
 
@@ -61,7 +61,7 @@ The story screen is a narrative device for the game, allowing narration, dialogu
 
 Once the text has scrolled off the screen or the user presses the “skip” button, the game transitions back into the in-game-screen and in-game time resumes.
 
-#### (Requirement 3.1.5) Ending credits screen
+#### (Requirement 3.1.5) Ending Credits Screen
 
 ![Ending Credits Screen](EndingCreditsScreen.png)
 
