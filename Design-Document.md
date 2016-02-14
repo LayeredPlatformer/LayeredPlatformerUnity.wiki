@@ -8,21 +8,17 @@ This Design Document provides design guidance for the the full project (both Min
 Each design section is referenced by its corresponding requirement number.  This document uses Version 2 of the Requirements Document.
 
 ##Screens
-
 This game will have several distinct screens. Each of these screens has a distinct UI, though the design (fonts, etc) should be consistent between screens.
 <br><br>
 The behavior of this game can be represented as a state machine, with several screens representing these distinct states. The game will be in one state at a time, and transitions between these states are governed by a set of finite behaviors. The possible path through the use of this app is as follows:
 <br><br>
 ![Screen States](ScreenStates.png)
-<br><br>
 
 The screens above are now described in detail, along with mock-up designs created using stock images.
 
 #### (Requirement 3.1.1) In-game screen 
 
 ![In-game Screen](InGameScreen.png)
-
-<br><br>
 
 This is the screen that will show during actual gameplay. The player will be able to see the immediate surroundings of the character. The camera will automatically follow the character as he navigates the level. This screen will provide the player with the following controls:
 
@@ -37,7 +33,6 @@ This is the screen that will show during actual gameplay. The player will be abl
 
 ![Start Screen](StartScreen.png)
 
-<br><br>
 This screen is displayed as the game opens, and greets players each time they return to the app. It contains a few different menu options, each of which transitions the user to a different screen, depending on the option selected. These menu buttons should be located at the bottom of the screen, and be sized large enough that they display well even on low-resolution screens. The remained of the screen can contain an image, perhaps a large image of the main character. The menu options required are:
 
 1. New Game: When used, this button immediately creates a new, empty save-state, then transitions the user to the in-game-screen to begin gameplay.
