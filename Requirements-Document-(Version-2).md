@@ -93,6 +93,13 @@ This investigation reveals that the Watcher named Charity has altered the origin
  * 3.9.5 Music
   * Each layer on each level will have music associated with it.
 
+#### 3.10 Enemies
+
+ * Basic Enemies
+  * The player will have a number of minor enemies to fight before reaching the Watcher at the end of the level.
+ * Charity Watcher
+  * This enemy will act as a "boss" and will have similar abilities to the apprentice Watcher.  This enemy will have the ShadowBlink ability.
+
 ## 4 Semester Milestone
 
 #### 4.1 New levels
