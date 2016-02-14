@@ -3,7 +3,7 @@
 Layered Platform Unity Project
 
 ## Document Scope
-This Design Document provides design guidance for the the full project (both Minimum Viable Product and a Semester Milestone goal). The engineering team will use the guidance in this document to produce a product that meets the standards described in the Requirements Document for this project.
+This Design Document provides design guidance for the the full project (both Minimum Viable Product and a Semester Milestone goal). The team will use the guidance in this document to produce a product that meets the standards described in the Requirements Document for this project.
 <br><br>
 Each design section is referenced by its corresponding requirement number.  This document uses Version 2 of the Requirements Document.
 
