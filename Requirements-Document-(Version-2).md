@@ -95,9 +95,9 @@ This investigation reveals that the Watcher named Charity has altered the origin
 
 #### 3.10 Enemies
 
- * Basic Enemies
+ * 3.10.1 Basic Enemies
   * The player will have a number of minor enemies to fight before reaching the Watcher at the end of the level.
- * Charity Watcher
+ * 3.10.2 Charity Watcher
   * This enemy will act as a "boss" and will have similar abilities to the apprentice Watcher.  This enemy will have the ShadowBlink ability.
 
 ## 4 Semester Milestone
@@ -113,8 +113,7 @@ This investigation reveals that the Watcher named Charity has altered the origin
 
 #### 4.2 List of Watchers (Inspired by the 7 Virtues)
 
-* 4.2.1 Charity Watcher
- * This Watcher is very similar in abilities and looks to the apprentice Watcher.  This Watcher has the ShadowBlink ability.
+* 4.2.1 Charity Watcher (See 3.10.2)
 * 4.2.2 Temperance Watcher
  * This Watcher is somber and uses its abilities sparingly, but its attack is very strong.
 * 4.2.3 Chastity Watcher
@@ -142,5 +141,4 @@ The story's beginning and ending remain largely unchanged.  The apprentice inves
 The difference is in the Watchers.  Instead of one rogue Watcher, there are 8 total Watchers (described in requirement 4.2).  As the apprentice defeats each Watcher, it becomes apparent that the Watchers are being controlled.  As each Watcher is defeated, they are freed from slavery and begin to help the apprentice.
 <br><br>
 The final Watcher, the Master Watcher, is revealed to be the evil mastermind.  With the help of the Virtuous Watchers, the apprentice defeats the Master Watcher to restore the timeline.
-
 
