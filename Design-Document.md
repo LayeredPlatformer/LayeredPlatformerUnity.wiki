@@ -13,14 +13,14 @@ This game will have several distinct screens. Each of these screens has a distin
 <br><br>
 The behavior of this game can be represented as a state machine, with several screens representing these distinct states. The game will be in one state at a time, and transitions between these states are governed by a set of finite behaviors. The possible path through the use of this app is as follows:
 <br><br>
-(Add image here)
+![Screen States](ScreenStates.png)
 <br><br>
 
 The screens above are now described in detail, along with mock-up designs created using stock images.
 
 #### (Requirement 3.1.1) In-game screen 
 
-(Add image here)
+![In-game Screen](InGameScreen.png)
 
 <br><br>
 
@@ -35,7 +35,8 @@ This is the screen that will show during actual gameplay. The player will be abl
 
 #### (Requirement 3.1.2) Start screen
 
-(Add image here)
+![Start Screen](StartScreen.png)
+
 <br><br>
 This screen is displayed as the game opens, and greets players each time they return to the app. It contains a few different menu options, each of which transitions the user to a different screen, depending on the option selected. These menu buttons should be located at the bottom of the screen, and be sized large enough that they display well even on low-resolution screens. The remained of the screen can contain an image, perhaps a large image of the main character. The menu options required are:
 
@@ -45,7 +46,7 @@ This screen is displayed as the game opens, and greets players each time they re
 
 #### (Requirement 3.1.3) Pause screen
 
-(Add image here)
+![Pause Screen](PauseScreen.png)
 
 This screen appears whenever the game is paused. When activated, all actions, time, and gameplay is suspended, removing all the interface items of the in-game-screen. This screen applies a simple blurring effect to the game in progress, allowing players to see their progress while simultaneously focusing on the menu options available to them in this screen. Game music and sounds will suspend while the game is paused. The options available to a player on the paused screen are:
 
@@ -55,7 +56,7 @@ This screen appears whenever the game is paused. When activated, all actions, ti
 
 #### (Requirement 3.1.4) Story screen
 
-(Add image here)
+![Story Screen](StoryScreen.png)
 
 The story screen is a narrative device for the game, allowing narration, dialogue, and other text to play. When this screen opens, a blur effect is applied to the current gameplay window, similar to the effect that appears during the pause screen. Like the pause screen, game progression is suspended until the user exits this screen. This screen must contain the following items:
 
@@ -67,7 +68,7 @@ Once the text has scrolled off the screen or the user presses the “skip” but
 
 #### (Requirement 3.1.5) Ending credits screen
 
-(Add image here)
+![Ending Credits Screen](EndingCreditsScreen.png)
 
 This screen displays once gameplay is complete. In addition to scrolling text containing the game creators and contributors, an image displays in the background, and music plays over the scrolling text. Tapping the screen twice skips the credits. Either when the credits are skipped or they finish scrolling, the game transitions to the main menu.
 
