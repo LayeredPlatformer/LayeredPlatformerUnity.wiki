@@ -6,7 +6,7 @@ An overview of the test specifications is provided in this section.
 
 * 1.1.1 Assure game mechanics function properly
 
-* * We will test to assure that game logic is working properly, such as game state, animations, and object interaction.
+** We will test to assure that game logic is working properly, such as game state, animations, and object interaction.
 
 * 1.1.2 Test game play
 
