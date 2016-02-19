@@ -4,6 +4,6 @@
 
 ## 2 Test Plan
 
-### 2.1 Testing Strategy
+#### 2.1 Testing Strategy
 
 ## 3 Test Procedure
