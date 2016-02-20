@@ -2,7 +2,7 @@
 
 ## Introduction
 An overview of the test specifications is provided in this section. Numbering reflects the relationships to requirements document. 
-#### Objectives
+### Objectives
 
 * Assure game mechanics function properly
  * We will test to assure that game logic is working properly, such as game state, animations, and object interaction.
@@ -11,7 +11,7 @@ An overview of the test specifications is provided in this section. Numbering re
 
 ## Test Plan
 
-#### Components to be tested
+### Components to be tested
 
 * Screens - 3.1
  * Gameplay screen
@@ -48,7 +48,7 @@ An overview of the test specifications is provided in this section. Numbering re
     * Difficulty
     * Transitions into and out of levels
 
-#### Testing Strategy
+### Testing Strategy
 
 * Unit testing
  * As assets are developed, test their behavior using Unity's 'play' function.
@@ -60,25 +60,25 @@ An overview of the test specifications is provided in this section. Numbering re
 
 ## Test Specification
 
-#### Testing Procedure 
+### Testing Procedure 
 
-##### Unit tests
+#### Unit tests
 * 3.1 - Screens
  * 3.1.1 - Game screen
    * Will be tested as it is constructed to see if components are in place and functioning properly. As much as possible, one set of components should be tested before another is added.
-   * Includes testing of pause feature and other buttons.
-   * For mobile versions of game, includes the control stick feature.
+    * Includes testing of pause feature and other buttons.
+    * For mobile versions of game, includes the control stick feature.
  * 3.1.2 - Start screen
    * Test that all menu buttons behave properly.
-   * Not much unit testing for this, most of its features are integration level, as buttons all navigate to other screens.
+    * Not much unit testing for this, most of its features are integration level, as buttons all navigate to other screens.
  * 3.1.3 - Pause screen
    * Test buttons for proper behavior
-   * Test settings menu behavior
+    * Test settings menu behavior
  * 3.1.4 - Story screen
    * The scroll and skip actions will both be tested, as well as the default printing of text.
  * 3.1.5 - Credits screen
    * Test for scroll and skip behavior.
-   * Test exit behavior after either a skip or reaching the end of the text.   
+    * Test exit behavior after either a skip or reaching the end of the text.   
 * Assets
  * 3.2 - Player
    * 3.2.1 - Movement
@@ -104,17 +104,17 @@ An overview of the test specifications is provided in this section. Numbering re
  * 3.9 - Other assets
    * 3.9.1 - Terrain
      * Platform prefabs shall be tested both by examination and with the play feature to ensure that collision boundaries and other behaviors are as desired.
-     * Fatal open spaces such as pits shall be tested for proper death triggers using the play feature.
+      * Fatal open spaces such as pits shall be tested for proper death triggers using the play feature.
    * 3.9.4 - Background
      * Tested along with layer behaviors above.
    * 3.9.5 - Music
      * Level music behavior will be tested along with layer behavior in the play feature.
-     * Menu and other music will be tested along with the respective screens or events.
-##### Integration and level testing
+      * Menu and other music will be tested along with the respective screens or events.
+#### Integration and level testing
 * Screens
  * Screens will be tested for proper transitioning between them, as each of them has at least one button that triggers a transition to another screen.
  * Main screen will be tested in conjunction with the Player to make sure that all Player instructions function as intended, that health monitoring is properly synchronized, and that the camera behaves as desired.
 * Level tests
  * Levels will be tested in pieces and in their entirety to test for proper Player and Enemy behavior and interaction, proper terrain behavior, layer transitions, and overall playability. 
-##### Validation testing
+#### Validation testing
 * The entire program will be tested, following various paths, including quitting immediately, quitting mid-level, and consecutive sessions, including playing again after quitting a level, playing after a game over, and playing after successful completion of the level.
