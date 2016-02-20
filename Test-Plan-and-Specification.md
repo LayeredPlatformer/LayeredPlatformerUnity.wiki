@@ -81,8 +81,8 @@ An overview of the test specifications is provided in this section. Numbering re
   * Test exit behavior after either a skip or reaching the end of the text.   
 * Assets
  * 3.2 - Player
-  * 3.2.1 - Movement
-   * Test for proper horizontal movement, including speed and momentum, when changes to the player asset are made by using the play button.
+   * 3.2.1 - Movement
+     * Test for proper horizontal movement, including speed and momentum, when changes to the player asset are made by using the play button.
   * 3.2.2 - Jump
    * Test for proper vertical movement, including jump height and jump and fall speed, when changes to the player asset are made by using the play button.
   * 3.2.3 - Attacks
