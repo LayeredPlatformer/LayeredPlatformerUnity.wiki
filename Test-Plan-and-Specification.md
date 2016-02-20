@@ -1,4 +1,4 @@
-# Test Plan and Specification
+* # Test Plan and Specification
 
 ## Introduction
 An overview of the test specifications is provided in this section. Numbering reflects the relationships to requirements document. 
@@ -22,31 +22,31 @@ An overview of the test specifications is provided in this section. Numbering re
 * Gameplay
  * Player abilities and movement - 3.2, 3.4
    * Basic movement
-   * Jump
-   * Basic attacks
-   * Health and damage
-   * Shadow trail
-   * ShadowBlink
-   * Layer jump
+    * Jump
+    * Basic attacks
+    * Health and damage
+    * Shadow trail
+    * ShadowBlink
+    * Layer jump
  * Layer system - 3.3
    * Layer visibility
-   * Layer translucency
-   * Layer consistency
-   * Layer transitions
-   * Background changes
-   * Music changes
+    * Layer translucency
+    * Layer consistency
+    * Layer transitions
+    * Background changes
+    * Music changes
  * Enemies - 3.10
    * Movement
-   * Attacks
-   * Health and damage
+    * Attacks
+    * Health and damage
  * Object behaviors - 3.9
    * Platform collisions
-   * Pitfall reactions
-   * Camera movement
+    * Pitfall reactions
+    * Camera movement
  * Levels - 3.6
    * Able to get from start to finish
-   * Difficulty
-   * Transitions into and out of levels
+    * Difficulty
+    * Transitions into and out of levels
 
 #### Testing Strategy
 
