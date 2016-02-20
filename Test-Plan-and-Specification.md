@@ -21,32 +21,32 @@ An overview of the test specifications is provided in this section. Numbering re
  * Credits screen
 * Gameplay
  * Player abilities and movement - 3.2, 3.4
-  * Basic movement
-  * Jump
-  * Basic attacks
-  * Health and damage
-  * Shadow trail
-  * ShadowBlink
-  * Layer jump
+   * Basic movement
+   * Jump
+   * Basic attacks
+   * Health and damage
+   * Shadow trail
+   * ShadowBlink
+   * Layer jump
  * Layer system - 3.3
-  * Layer visibility
-  * Layer translucency
-  * Layer consistency
-  * Layer transitions
-  * Background changes
-  * Music changes
+   * Layer visibility
+   * Layer translucency
+   * Layer consistency
+   * Layer transitions
+   * Background changes
+   * Music changes
  * Enemies - 3.10
-  * Movement
-  * Attacks
-  * Health and damage
+   * Movement
+   * Attacks
+   * Health and damage
  * Object behaviors - 3.9
-  * Platform collisions
-  * Pitfall reactions
-  * Camera movement
+   * Platform collisions
+   * Pitfall reactions
+   * Camera movement
  * Levels - 3.6
-  * Able to get from start to finish
-  * Difficulty
-  * Transitions into and out of levels
+   * Able to get from start to finish
+   * Difficulty
+   * Transitions into and out of levels
 
 #### Testing Strategy
 
@@ -65,51 +65,51 @@ An overview of the test specifications is provided in this section. Numbering re
 ##### Unit tests
 * 3.1 - Screens
  * 3.1.1 - Game screen
-  * Will be tested as it is constructed to see if components are in place and functioning properly. As much as possible, one set of components should be tested before another is added.
-  * Includes testing of pause feature and other buttons.
-  * For mobile versions of game, includes the control stick feature.
+   * Will be tested as it is constructed to see if components are in place and functioning properly. As much as possible, one set of components should be tested before another is added.
+   * Includes testing of pause feature and other buttons.
+   * For mobile versions of game, includes the control stick feature.
  * 3.1.2 - Start screen
-  * Test that all menu buttons behave properly.
-  * Not much unit testing for this, most of its features are integration level, as buttons all navigate to other screens.
+   * Test that all menu buttons behave properly.
+   * Not much unit testing for this, most of its features are integration level, as buttons all navigate to other screens.
  * 3.1.3 - Pause screen
-  * Test buttons for proper behavior
-  * Test settings menu behavior
+   * Test buttons for proper behavior
+   * Test settings menu behavior
  * 3.1.4 - Story screen
-  * The scroll and skip actions will both be tested, as well as the default printing of text.
+   * The scroll and skip actions will both be tested, as well as the default printing of text.
  * 3.1.5 - Credits screen
-  * Test for scroll and skip behavior.
-  * Test exit behavior after either a skip or reaching the end of the text.   
+   * Test for scroll and skip behavior.
+   * Test exit behavior after either a skip or reaching the end of the text.   
 * Assets
  * 3.2 - Player
    * 3.2.1 - Movement
      * Test for proper horizontal movement, including speed and momentum, when changes to the player asset are made by using the play button.
-  * 3.2.2 - Jump
-   * Test for proper vertical movement, including jump height and jump and fall speed, when changes to the player asset are made by using the play button.
-  * 3.2.3 - Attacks
-   * Test both the short range (left click/tap) and long range (right click/swipe) attacks by using play feature after relevant changes are made to the player or to the weapons.
-  * 3.2.4 - Health and damage
-   * Using the play feature and the console, test that the damage animations and health monitoring behave as expected at different intervals.
+   * 3.2.2 - Jump
+     * Test for proper vertical movement, including jump height and jump and fall speed, when changes to the player asset are made by using the play button.
+   * 3.2.3 - Attacks
+     * Test both the short range (left click/tap) and long range (right click/swipe) attacks by using play feature after relevant changes are made to the player or to the weapons.
+   * 3.2.4 - Health and damage
+     * Using the play feature and the console, test that the damage animations and health monitoring behave as expected at different intervals.
  * 3.3 - Layers
-  * 3.3.3 - Layer translucence
-   * Examine both in the development window views and the play function to make sure that visibility behaves properly
-  * 3.3.4 - Layer jump
-   * Test for proper layer switching behavior while using the Play feature.
+   * 3.3.3 - Layer translucence
+     * Examine both in the development window views and the play function to make sure that visibility behaves properly
+   * 3.3.4 - Layer jump
+     * Test for proper layer switching behavior while using the Play feature.
  * 3.4 - Shadow
-  * 3.4.1 - Shadow trail
-   * Tested along with movement above. Ensure proper behavior, including correct follow time.
-  * 3.4.2 - ShadowBlink
-   * Using play feature, test ShadowBlink behavior in multiple situations, including during jumps and falls.
+   * 3.4.1 - Shadow trail
+     * Tested along with movement above. Ensure proper behavior, including correct follow time.
+   * 3.4.2 - ShadowBlink
+     * Using play feature, test ShadowBlink behavior in multiple situations, including during jumps and falls.
  * 3.10 - Enemies
    * Enemies will be tested in much the same way as the Player; see movement, attacks, and health and damage in Player section above. This applies to both basic enemies and bosses.
  * 3.9 - Other assets
-  * 3.9.1 - Terrain
-   * Platform prefabs shall be tested both by examination and with the play feature to ensure that collision boundaries and other behaviors are as desired.
-   * Fatal open spaces such as pits shall be tested for proper death triggers using the play feature.
-  * 3.9.4 - Background
-   * Tested along with layer behaviors above.
-  * 3.9.5 - Music
-   * Level music behavior will be tested along with layer behavior in the play feature.
-   * Menu and other music will be tested along with the respective screens or events.
+   * 3.9.1 - Terrain
+     * Platform prefabs shall be tested both by examination and with the play feature to ensure that collision boundaries and other behaviors are as desired.
+     * Fatal open spaces such as pits shall be tested for proper death triggers using the play feature.
+   * 3.9.4 - Background
+     * Tested along with layer behaviors above.
+   * 3.9.5 - Music
+     * Level music behavior will be tested along with layer behavior in the play feature.
+     * Menu and other music will be tested along with the respective screens or events.
 ##### Integration and level testing
 * Screens
  * Screens will be tested for proper transitioning between them, as each of them has at least one button that triggers a transition to another screen.
