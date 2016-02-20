@@ -1,4 +1,4 @@
-# Test Plan and Specification
+Layered Platformer Unity project
 
 ## Introduction
 An overview of the test specifications is provided in this section. Numbering reflects the relationships to requirements document. 
