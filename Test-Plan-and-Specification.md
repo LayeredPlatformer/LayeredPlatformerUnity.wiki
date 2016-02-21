@@ -84,23 +84,23 @@ Each section references a requirement number. This document references [Version 
  * (Requirement 3.2) Player
    * (Requirement 3.2.1) Movement
      * Test for proper horizontal movement, including speed and momentum, when changes to the player asset are made by using the play button.
-    * Jump
+    * (Requirement 3.2.2) Jump
       * Test for proper vertical movement, including jump height and jump and fall speed, when changes to the player asset are made by using the play button.
-    * Attacks
+    * (Requirement 3.2.3) Attacks
       * Test both the short range (left click/tap) and long range (right click/swipe) attacks by using play feature after relevant changes are made to the player or to the weapons.
-    * Health and damage
+    * (Requirement 3.2.4) Health and damage
       * Using the play feature and the console, test that the damage animations and health monitoring behave as expected at different intervals.
- * Layers
-   * Layer translucence
+ * (Requirement 3.3) Layers
+   * (Requirement 3.3.3) Layer translucence
      * Examine both in the development window views and the play function to make sure that visibility behaves properly
-    * Layer jump
+    * (Requirement 3.3.4) Layer jump
       * Test for proper layer switching behavior while using the Play feature.
  * Shadow
-   * Shadow trail
+   * (Requirement 3.4.1) Shadow trail
      * Tested along with movement above. Ensure proper behavior, including correct follow time.
-    * ShadowBlink
+    * (Requirement 3.4.2) ShadowBlink
       * Using play feature, test ShadowBlink behavior in multiple situations, including during jumps and falls.
- * Enemies
+ * (Requirement 3.10) Enemies
    * Enemies will be tested in much the same way as the Player; see movement, attacks, and health and damage in Player section above. This applies to both basic enemies and bosses.
  * Other assets
    * Terrain
