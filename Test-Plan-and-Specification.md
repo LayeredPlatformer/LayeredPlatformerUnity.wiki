@@ -13,15 +13,15 @@ An overview of the test specifications is provided in this section. Numbering re
 
 ### Components to be tested
 
-* 2.1 Screens - 3.1
+* 2.1 - Screens - 3.1
  * Gameplay screen
  * Start screen
  * Pause screen
  * Story screens
  * Credits screen
-* Gameplay
- * 2.2 Player abilities and movement - 3.2, 3.4
-   * Basic movement
+* 2.2 - Gameplay
+ * 2.2.1 - Player abilities and movement - 3.2, 3.4
+   * 2.2.1.1 - Basic movement
     * Jump
     * Basic attacks
     * Health and damage
