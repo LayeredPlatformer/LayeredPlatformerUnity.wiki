@@ -4,11 +4,11 @@ Layered Platformer Unity project
 An overview of the test specifications is provided in this section.
 
 Each section references a requirement number. This document references [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
-### Objectives
+### 1.1 Objectives
 
-* 1.1 Assure game mechanics function properly
+* 1.1.1 Assure game mechanics function properly
  * We will test to assure that game logic is working properly, such as game state, animations, and object interaction.
-* 1.2 Test game play
+* 1.1.2 Test game play
  * Game play will be tested and evaluated to assure a quality user experience.
 
 ## 2 Test Plan
@@ -22,7 +22,7 @@ Each section references a requirement number. This document references [Version 
  * Story screens
  * Credits screen
 * 2.1.2 Gameplay
- * 2.1.2.1 - Player abilities and movement - 3.2, 3.4
+ * 2.1.2.1 Player abilities and movement - 3.2, 3.4
     * Basic movement
     * Jump
     * Basic attacks
@@ -30,55 +30,55 @@ Each section references a requirement number. This document references [Version 
     * Shadow trail
     * ShadowBlink
     * Layer jump
- * 2.1.2.2 - Layer system - 3.3
+ * 2.1.2.2 Layer system - 3.3
     * Layer visibility
     * Layer translucency
     * Layer consistency
     * Layer transitions
     * Background changes
     * Music changes
- * 2.1.2.3 - Enemies - 3.5
+ * 2.1.2.3 Enemies - 3.5
     * Movement
     * Attacks
     * Health and damage
- * 2.1.2.4 - Object behaviors - 3.6
+ * 2.1.2.4 Object behaviors - 3.6
    * Platform collisions
     * Pitfall reactions
     * Camera movement
- * 2.1.2.5 - Levels - 3.6
+ * 2.1.2.5 Levels - 3.6
    * Able to get from start to finish
     * Difficulty
     * Transitions into and out of levels
 
 ### 2.2 Testing Strategy
 
-* 2.2.1 - Unit testing
+* 2.2.1 Unit testing
  * As assets are developed, test their behavior using Unity's 'play' function.
-* 2.2.2 - Integration testing
+* 2.2.2 Integration testing
  * During and after level building, play to test that gaps that are meant to be cross-able can actually be crossed, and that players can move through the level without becoming helplessly stuck
  * After primary level building, play to test for appropriate difficulty 
-* 2.2.3 - Validation testing
+* 2.2.3 Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
 
 ## 3 Test Specification
 
-### Testing Procedure 
+### 3.1 Testing Procedure 
 
 #### Unit tests
-* 3.1 - Screens
- * 3.1.1 - Game screen
+* 3.1.1 Screens
+ * 3.1.1.1 - Game screen
    * Will be tested as it is constructed to see if components are in place and functioning properly. As much as possible, one set of components should be tested before another is added.
     * Includes testing of pause feature and other buttons.
     * For mobile versions of game, includes the control stick feature.
- * 3.1.2 - Start screen
+ * 3.1.1.2 - Start screen
    * Test that all menu buttons behave properly.
     * Not much unit testing for this, most of its features are integration level, as buttons all navigate to other screens.
- * 3.1.3 - Pause screen
+ * 3.1.1.3 - Pause screen
    * Test buttons for proper behavior
     * Test settings menu behavior
- * 3.1.4 - Story screen
+ * 3.1.1.4 - Story screen
    * The scroll and skip actions will both be tested, as well as the default printing of text.
- * 3.1.5 - Credits screen
+ * 3.1.1.5 - Credits screen
    * Test for scroll and skip behavior.
     * Test exit behavior after either a skip or reaching the end of the text.   
 * 3.2 - Assets
