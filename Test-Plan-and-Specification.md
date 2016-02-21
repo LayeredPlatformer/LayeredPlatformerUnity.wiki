@@ -65,24 +65,24 @@ Each section references a requirement number. This document references [Version 
 ### Integration Testing 
 
 * Screens
- * Game screen
+ * (Requirement 3.1.1) Game screen
    * Will be tested as it is constructed to see if components are in place and functioning properly. As much as possible, one set of components should be tested before another is added.
     * Includes testing of pause feature and other buttons.
     * For mobile versions of game, includes the control stick feature.
- * Start screen
+ * (Requirement 3.1.2) Start screen
    * Test that all menu buttons behave properly.
     * Not much unit testing for this, most of its features are integration level, as buttons all navigate to other screens.
- * Pause screen
+ * (Requirement 3.1.3) Pause screen
    * Test buttons for proper behavior
     * Test settings menu behavior
- * Story screen
+ * (Requirement 3.1.4) Story screen
    * The scroll and skip actions will both be tested, as well as the default printing of text.
- * Credits screen
+ * (Requirement 3.1.5) Credits screen
    * Test for scroll and skip behavior.
     * Test exit behavior after either a skip or reaching the end of the text.   
 * Assets
- * Player
-   * Movement
+ * (Requirement 3.2) Player
+   * (Requirement 3.2.1) Movement
      * Test for proper horizontal movement, including speed and momentum, when changes to the player asset are made by using the play button.
     * Jump
       * Test for proper vertical movement, including jump height and jump and fall speed, when changes to the player asset are made by using the play button.
