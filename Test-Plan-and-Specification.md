@@ -13,16 +13,16 @@ Each section references a requirement number. This document references [Version 
 
 ## 2 Test Plan
 
-### Components to be tested
+### 2.1 Components to be tested
 
-* 2.1 - Screens - 3.1
+* 2.1.1 Screens - 3.1
  * Gameplay screen
  * Start screen
  * Pause screen
  * Story screens
  * Credits screen
-* 2.2 - Gameplay
- * 2.2.1 - Player abilities and movement - 3.2, 3.4
+* 2.1.2 Gameplay
+ * 2.1.2.1 - Player abilities and movement - 3.2, 3.4
     * Basic movement
     * Jump
     * Basic attacks
@@ -30,34 +30,34 @@ Each section references a requirement number. This document references [Version 
     * Shadow trail
     * ShadowBlink
     * Layer jump
- * 2.2.2 - Layer system - 3.3
+ * 2.1.2.2 - Layer system - 3.3
     * Layer visibility
     * Layer translucency
     * Layer consistency
     * Layer transitions
     * Background changes
     * Music changes
- * 2.2.3 - Enemies - 3.5
+ * 2.1.2.3 - Enemies - 3.5
     * Movement
     * Attacks
     * Health and damage
- * 2.2.4 - Object behaviors - 3.6
+ * 2.1.2.4 - Object behaviors - 3.6
    * Platform collisions
     * Pitfall reactions
     * Camera movement
- * 2.2.5 - Levels - 3.6
+ * 2.1.2.5 - Levels - 3.6
    * Able to get from start to finish
     * Difficulty
     * Transitions into and out of levels
 
-### Testing Strategy
+### 2.2 Testing Strategy
 
-* 2.3 - Unit testing
+* 2.2.1 - Unit testing
  * As assets are developed, test their behavior using Unity's 'play' function.
-* 2.4 - Integration testing
+* 2.2.2 - Integration testing
  * During and after level building, play to test that gaps that are meant to be cross-able can actually be crossed, and that players can move through the level without becoming helplessly stuck
  * After primary level building, play to test for appropriate difficulty 
-* 2.5 - Validation testing
+* 2.2.3 - Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
 
 ## 3 Test Specification
