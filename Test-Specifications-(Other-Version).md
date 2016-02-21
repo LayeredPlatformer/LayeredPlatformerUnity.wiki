@@ -22,7 +22,7 @@ Each section references a requirement number. This document references [Version 
  * (Requirement 3.1.4) Story screens
  * (Requirement 3.1.5) Credits screen
 * Gameplay
- * Player abilities and movement
+ * (Requirement 3.2) Player abilities and movement
     * (Requirement 3.2.1) Basic movement
     * (Requirement 3.2.2) Jump
     * (Requirement 3.2.3) Basic attacks
@@ -30,7 +30,7 @@ Each section references a requirement number. This document references [Version 
     * (Requirement 3.4.1) Shadow trail
     * (Requirement 3.4.2) ShadowBlink
     * (Requirement 3.3.4) Layer jump
- * Layer system
+ * (Requirement 3.3) Layer system
     * (Requirement 3.3.1) Layer consistency
     * (Requirement 3.3.1) Layer visibility
     * (Requirement 3.3.3) Layer translucency
