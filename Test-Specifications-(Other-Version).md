@@ -15,12 +15,12 @@ Each section references a requirement number. This document references [Version 
 
 ### Components to be tested
 
-* Screens - 3.1
- * Gameplay screen
- * Start screen
- * Pause screen
- * Story screens
- * Credits screen
+* (Requirement 3.1) Screens
+ * (Requirement 3.1.1) Gameplay screen
+ * (Requirement 3.1.2) Start screen
+ * (Requirement 3.1.3) Pause screen
+ * (Requirement 3.1.4) Story screens
+ * (Requirement 3.1.5) Credits screen
 * Gameplay
  * Player abilities and movement - 3.2, 3.4
     * Basic movement
