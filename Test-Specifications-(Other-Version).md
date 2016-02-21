@@ -41,14 +41,14 @@ Each section references a requirement number. This document references [Version 
     * Movement
     * Attacks
     * Health and damage
- * Object behaviors - 3.6
-   * Platform collisions
-    * Pitfall reactions
-    * Camera movement
  * (Requirement 3.6) Levels
    * Able to get from start to finish
     * Difficulty
     * Transitions into and out of levels
+ * Miscellaneous Raw testing
+   * Platform collisions
+    * Pitfall reactions
+    * Camera movement
 
 ### Testing Strategy
 
