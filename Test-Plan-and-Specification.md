@@ -1,7 +1,9 @@
 Layered Platformer Unity project
 
 ## Introduction
-An overview of the test specifications is provided in this section. Numbering reflects the relationships to requirements document. 
+An overview of the test specifications is provided in this section.
+
+Each section is referenced by its corresponding requirement number. This document references [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
 ### Objectives
 
 * 1.1 Assure game mechanics function properly
