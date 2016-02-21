@@ -21,22 +21,22 @@ An overview of the test specifications is provided in this section. Numbering re
  * Credits screen
 * 2.2 - Gameplay
  * 2.2.1 - Player abilities and movement - 3.2, 3.4
-   * 2.2.1.1 - Basic movement
+    * Basic movement
     * Jump
     * Basic attacks
     * Health and damage
     * Shadow trail
     * ShadowBlink
     * Layer jump
- * Layer system - 3.3
-   * Layer visibility
+ * 2.2.2 - Layer system - 3.3
+    * Layer visibility
     * Layer translucency
     * Layer consistency
     * Layer transitions
     * Background changes
     * Music changes
- * Enemies - 3.10
-   * Movement
+ * 2.2.3 - Enemies - 3.10
+    * Movement
     * Attacks
     * Health and damage
  * Object behaviors - 3.9
