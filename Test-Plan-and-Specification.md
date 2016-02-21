@@ -4,11 +4,11 @@ Layered Platformer Unity project
 An overview of the test specifications is provided in this section.
 
 Each section references a requirement number. This document references [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
-### 1.1 Objectives
+### Objectives
 
-* 1.1.1 Assure game mechanics function properly
+* Assure game mechanics function properly
  * We will test to assure that game logic is working properly, such as game state, animations, and object interaction.
-* 1.1.2 Test game play
+* Test game play
  * Game play will be tested and evaluated to assure a quality user experience.
 
 ## Test Plan
