@@ -51,17 +51,16 @@ Each section references a requirement number. This document references [Version 
     * Camera movement
 
 ### Testing Strategy
-* Unit testing
- * As assets are developed, their behavior will be tested using Unity's 'play' function.
 * Integration testing
- * During and after level building, play to test that gaps that are meant to be cross-able can actually be crossed, and that players can move through the level without becoming helplessly stuck
- * After primary level building, play to test for appropriate difficulty 
+ * As assets are created, the behavior of the interaction of that asset with the rest of the game world will be tested using Unity's 'play' function.
+ * During and after level building, 'play' the level to ensure that it is created such that the player can complete all aspects of the level
+ * After primary level building, 'play' to test for appropriate difficulty 
 * Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
 
 ## Test Specification
 
-### Unit tests 
+### Integration Testing 
 
 * Screens
  * Game screen
@@ -111,7 +110,7 @@ Each section references a requirement number. This document references [Version 
       * Level music behavior will be tested along with layer behavior in the play feature.
        * Menu and other music will be tested along with the respective screens or events.
 
-### Integration and level testing
+### Level Testing
 * Screens
  * Screens will be tested for proper transitioning between them, as each of them has at least one button that triggers a transition to another screen.
  * Main screen will be tested in conjunction with the Player to make sure that all Player instructions function as intended, that health monitoring is properly synchronized, and that the camera behaves as desired.
