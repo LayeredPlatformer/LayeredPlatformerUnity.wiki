@@ -99,7 +99,7 @@ Each section references a requirement number. This document references [Version 
  * 3.2.3 - Shadow
    * 3.2.3.1 - Shadow trail
      * Tested along with movement above. Ensure proper behavior, including correct follow time.
-    * 3.2.3.1 - ShadowBlink
+    * 3.2.3.2 - ShadowBlink
       * Using play feature, test ShadowBlink behavior in multiple situations, including during jumps and falls.
  * 3.2.4 - Enemies
    * Enemies will be tested in much the same way as the Player; see movement, attacks, and health and damage in Player section above. This applies to both basic enemies and bosses.
