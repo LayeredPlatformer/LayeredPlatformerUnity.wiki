@@ -55,7 +55,7 @@ Each section references a requirement number. This document references [Version 
  * As assets are created, the behavior of the interaction of that asset with the rest of the game world will be tested using Unity's 'play' function.
  * During and after level building, 'play' the level to ensure that it is created such that the player can complete all aspects of the level
  * After primary level building, 'play' to test for appropriate difficulty 
-* Level Tests
+* Level Testing
  * Levels will be tested in pieces and in their entirety to test for proper Player and Enemy behavior and interaction, proper terrain behavior, layer transitions, and overall playability. 
 * Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
