@@ -81,15 +81,15 @@ Each section references a requirement number. This document references [Version 
  * 3.1.1.5 - Credits screen
    * Test for scroll and skip behavior.
     * Test exit behavior after either a skip or reaching the end of the text.   
-* 3.2 - Assets
- * 3.2.1 - Player
-   * 3.2.1.1 - Movement
+* 3.1.2 - Assets
+ * 3.1.2.1 - Player
+   * 3.1.2.1.1 - Movement
      * Test for proper horizontal movement, including speed and momentum, when changes to the player asset are made by using the play button.
-    * 3.2.1.2 - Jump
+    * 3.1.2.1.2 - Jump
       * Test for proper vertical movement, including jump height and jump and fall speed, when changes to the player asset are made by using the play button.
-    * 3.2.1.2 - Attacks
+    * 3.1.2.1.3 - Attacks
       * Test both the short range (left click/tap) and long range (right click/swipe) attacks by using play feature after relevant changes are made to the player or to the weapons.
-    * 3.2.1.3 - Health and damage
+    * 3.1.2.1.4 - Health and damage
       * Using the play feature and the console, test that the damage animations and health monitoring behave as expected at different intervals.
  * 3.2.2 - Layers
    * 3.2.2.1 - Layer translucence
