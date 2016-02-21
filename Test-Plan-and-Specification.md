@@ -112,10 +112,10 @@ An overview of the test specifications is provided in this section. Numbering re
        * Menu and other music will be tested along with the respective screens or events.
 
 #### Integration and level testing
-* Screens
+* 3.7 - Screens
  * Screens will be tested for proper transitioning between them, as each of them has at least one button that triggers a transition to another screen.
  * Main screen will be tested in conjunction with the Player to make sure that all Player instructions function as intended, that health monitoring is properly synchronized, and that the camera behaves as desired.
-* Level tests
+* 3.8 - Level tests
  * Levels will be tested in pieces and in their entirety to test for proper Player and Enemy behavior and interaction, proper terrain behavior, layer transitions, and overall playability. 
 
 #### Validation testing
