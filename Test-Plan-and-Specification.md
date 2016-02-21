@@ -95,7 +95,7 @@ Each section references a requirement number. This document references [Version 
      * Examine both in the development window views and the play function to make sure that visibility behaves properly
     * (Requirement 3.3.4) Layer jump
       * Test for proper layer switching behavior while using the Play feature.
- * Shadow
+ * (Requirement 3.4) Shadow
    * (Requirement 3.4.1) Shadow trail
      * Tested along with movement above. Ensure proper behavior, including correct follow time.
     * (Requirement 3.4.2) ShadowBlink
