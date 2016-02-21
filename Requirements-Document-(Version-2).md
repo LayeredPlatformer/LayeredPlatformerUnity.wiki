@@ -27,6 +27,8 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
  * This screen serves as a mechanism to move along the plot of the story.  This will primarily show dialogue and allow the user to skip it entirely.
 * 3.1.5 Ending credits screen
  * At the end of the game, ending credits are shown. The start screen will then load.
+* 3.1.6 Screen Assets
+ * Graphic assets (animations, buttons, images, etc.) will be created for the screens.  In many cases, these assets will be shared.
 
 #### 3.2 Player abilities and attributes
 * 3.2.1 Left/right movement
