@@ -45,7 +45,7 @@ Each section references a requirement number. This document references [Version 
    * Able to get from start to finish
     * Difficulty
     * Transitions into and out of levels
- * Miscellaneous Raw testing
+ * Miscellaneous behavior
    * Platform collisions
     * Pitfall reactions
     * Camera movement
