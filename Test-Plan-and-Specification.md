@@ -1,17 +1,17 @@
 Layered Platformer Unity project
 
-## Introduction
+## 1 Introduction
 An overview of the test specifications is provided in this section.
 
 Each section references a requirement number. This document references [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
-### Objectives
+### 1.1 Objectives
 
-* Assure game mechanics function properly
+* 1.1.2 Assure game mechanics function properly
  * We will test to assure that game logic is working properly, such as game state, animations, and object interaction.
-* Test game play
+* 1.1.3 Test game play
  * Game play will be tested and evaluated to assure a quality user experience.
 
-## Test Plan
+## 2Test Plan
 
 ### 2.1 Components to be tested
 
@@ -22,7 +22,7 @@ Each section references a requirement number. This document references [Version 
  * Story screens
  * Credits screen
 * 2.1.2 Gameplay
- * (Requirement 3.2) Player abilities and movement - 3.2, 3.4
+ * 2.1.2.1 Player abilities and movement - 3.2, 3.4
     * Basic movement
     * Jump
     * Basic attacks
@@ -60,7 +60,7 @@ Each section references a requirement number. This document references [Version 
 * 2.2.3 Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
 
-## Test Specification
+## 3 Test Specification
 
 ### 3.1 Unit tests 
 
