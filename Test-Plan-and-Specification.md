@@ -22,7 +22,7 @@ Each section references a requirement number. This document references [Version 
  * Story screens
  * Credits screen
 * 2.1.2 Gameplay
- * 2.1.2.1 Player abilities and movement - 3.2, 3.4
+ * (Requirement 3.2) Player abilities and movement - 3.2, 3.4
     * Basic movement
     * Jump
     * Basic attacks
