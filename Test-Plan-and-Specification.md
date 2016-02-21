@@ -50,12 +50,12 @@ An overview of the test specifications is provided in this section. Numbering re
 
 ### Testing Strategy
 
-* Unit testing
+* 2.3 - Unit testing
  * As assets are developed, test their behavior using Unity's 'play' function.
-* Integration testing
+* 2.4 - Integration testing
  * During and after level building, play to test that gaps that are meant to be cross-able can actually be crossed, and that players can move through the level without becoming helplessly stuck
  * After primary level building, play to test for appropriate difficulty 
-* Validation testing
+* 2.5 - Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
 
 ## Test Specification
