@@ -35,11 +35,11 @@ An overview of the test specifications is provided in this section. Numbering re
     * Layer transitions
     * Background changes
     * Music changes
- * 2.2.3 - Enemies - 3.10
+ * 2.2.3 - Enemies - 3.5
     * Movement
     * Attacks
     * Health and damage
- * 2.2.4 - Object behaviors - 3.9
+ * 2.2.4 - Object behaviors - 3.6
    * Platform collisions
     * Pitfall reactions
     * Camera movement
