@@ -51,7 +51,8 @@ Each section references a requirement number. This document references [Version 
     * Camera movement
 
 ### Testing Strategy
-
+* Unit testing
+ * As assets are developed, test their behavior using Unity's 'play' function.
 * Integration testing
  * During and after level building, play to test that gaps that are meant to be cross-able can actually be crossed, and that players can move through the level without becoming helplessly stuck
  * After primary level building, play to test for appropriate difficulty 
