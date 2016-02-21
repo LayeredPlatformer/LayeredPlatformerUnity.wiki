@@ -15,28 +15,28 @@ Each section references a requirement number. This document references [Version 
 
 ### Components to be tested
 
-* (Requirement 3.1) Screens
+* Screens
  * (Requirement 3.1.1) Gameplay screen
  * (Requirement 3.1.2) Start screen
  * (Requirement 3.1.3) Pause screen
  * (Requirement 3.1.4) Story screens
  * (Requirement 3.1.5) Credits screen
 * Gameplay
- * Player abilities and movement - 3.2, 3.4
-    * Basic movement
-    * Jump
-    * Basic attacks
-    * Health and damage
-    * Shadow trail
-    * ShadowBlink
-    * Layer jump
- * Layer system - 3.3
-    * Layer visibility
-    * Layer translucency
-    * Layer consistency
-    * Layer transitions
-    * Background changes
-    * Music changes
+ * Player abilities and movement
+    * (Requirement 3.2.1) Basic movement
+    * (Requirement 3.2.2) Jump
+    * (Requirement 3.2.3) Basic attacks
+    * (Requirement 3.2.4) Health and damage
+    * (Requirement 3.4.1) Shadow trail
+    * (Requirement 3.4.2) ShadowBlink
+    * (Requirement 3.3.4) Layer jump
+ * Layer system
+    * (Requirement 3.3.1) Layer visibility
+    * (Requirement 3.3.3) Layer translucency
+    * (Requirement 3.3) Layer consistency
+    * (Requirement 3.3.4) Layer transitions
+    * (Requirement 3.9.4) Background changes
+    * (Requirement 3.9.5) Music changes
  * Enemies - 3.5
     * Movement
     * Attacks
