@@ -99,15 +99,15 @@ An overview of the test specifications is provided in this section. Numbering re
      * Tested along with movement above. Ensure proper behavior, including correct follow time.
     * 3.4.2 - ShadowBlink
       * Using play feature, test ShadowBlink behavior in multiple situations, including during jumps and falls.
- * 3.10 - Enemies
+ * 3.5 - Enemies
    * Enemies will be tested in much the same way as the Player; see movement, attacks, and health and damage in Player section above. This applies to both basic enemies and bosses.
- * 3.9 - Other assets
-   * 3.9.1 - Terrain
+ * 3.6 - Other assets
+   * 3.6.1 - Terrain
      * Platform prefabs shall be tested both by examination and with the play feature to ensure that collision boundaries and other behaviors are as desired.
       * Fatal open spaces such as pits shall be tested for proper death triggers using the play feature.
-    * 3.9.4 - Background
+    * 3.6.2 - Background
       * Tested along with layer behaviors above.
-    * 3.9.5 - Music
+    * 3.6.3 - Music
       * Level music behavior will be tested along with layer behavior in the play feature.
        * Menu and other music will be tested along with the respective screens or events.
 
