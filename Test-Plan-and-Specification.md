@@ -62,9 +62,8 @@ Each section references a requirement number. This document references [Version 
 
 ## 3 Test Specification
 
-### 3.1 Testing Procedure 
+### 3.1 Unit tests 
 
-#### Unit tests
 * 3.1.1 Screens
  * 3.1.1.1 Game screen
    * Will be tested as it is constructed to see if components are in place and functioning properly. As much as possible, one set of components should be tested before another is added.
@@ -113,12 +112,12 @@ Each section references a requirement number. This document references [Version 
       * Level music behavior will be tested along with layer behavior in the play feature.
        * Menu and other music will be tested along with the respective screens or events.
 
-#### Integration and level testing
-* 3.3 - Screens
+### 3.2 Integration and level testing
+* 3.2.1 - Screens
  * Screens will be tested for proper transitioning between them, as each of them has at least one button that triggers a transition to another screen.
  * Main screen will be tested in conjunction with the Player to make sure that all Player instructions function as intended, that health monitoring is properly synchronized, and that the camera behaves as desired.
-* 3.4 - Level tests
+* 3.2.2 - Level tests
  * Levels will be tested in pieces and in their entirety to test for proper Player and Enemy behavior and interaction, proper terrain behavior, layer transitions, and overall playability. 
 
-#### Validation testing
-* 3.5 - The entire program will be tested, following various paths, including quitting immediately, quitting mid-level, and consecutive sessions, including playing again after quitting a level, playing after a game over, and playing after successful completion of the level.
+### 3.3 Validation testing
+* 3.3.1 - The entire program will be tested, following various paths, including quitting immediately, quitting mid-level, and consecutive sessions, including playing again after quitting a level, playing after a game over, and playing after successful completion of the level.
