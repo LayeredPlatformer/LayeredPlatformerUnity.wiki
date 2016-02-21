@@ -11,7 +11,7 @@ Each section references a requirement number. This document references [Version 
 * 1.1.3 Test game play
  * Game play will be tested and evaluated to assure a quality user experience.
 
-## 2Test Plan
+## 2 Test Plan
 
 ### 2.1 Components to be tested
 
