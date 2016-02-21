@@ -1,6 +1,6 @@
 Layered Platformer Unity project
 
-## Introduction
+## 1 Introduction
 An overview of the test specifications is provided in this section.
 
 Each section references a requirement number. This document references [Version 2 of the Requirements Document](Requirements-Document-(Version-2)).
@@ -11,7 +11,7 @@ Each section references a requirement number. This document references [Version 
 * 1.2 Test game play
  * Game play will be tested and evaluated to assure a quality user experience.
 
-## Test Plan
+## 2 Test Plan
 
 ### Components to be tested
 
@@ -60,7 +60,7 @@ Each section references a requirement number. This document references [Version 
 * 2.5 - Validation testing
  * Combined components will be tested as a whole to make sure that the whole gameplay experience is enjoyable and meets our goals for it
 
-## Test Specification
+## 3 Test Specification
 
 ### Testing Procedure 
 
