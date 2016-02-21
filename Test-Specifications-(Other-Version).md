@@ -31,13 +31,13 @@ Each section references a requirement number. This document references [Version 
     * (Requirement 3.4.2) ShadowBlink
     * (Requirement 3.3.4) Layer jump
  * Layer system
+    * (Requirement 3.3.1) Layer consistency
     * (Requirement 3.3.1) Layer visibility
     * (Requirement 3.3.3) Layer translucency
-    * (Requirement 3.3) Layer consistency
     * (Requirement 3.3.4) Layer transitions
     * (Requirement 3.9.4) Background changes
     * (Requirement 3.9.5) Music changes
- * Enemies - 3.5
+ * (Requirement 3.10) Enemies
     * Movement
     * Attacks
     * Health and damage
@@ -45,7 +45,7 @@ Each section references a requirement number. This document references [Version 
    * Platform collisions
     * Pitfall reactions
     * Camera movement
- * Levels - 3.6
+ * (Requirement 3.6) Levels
    * Able to get from start to finish
     * Difficulty
     * Transitions into and out of levels
