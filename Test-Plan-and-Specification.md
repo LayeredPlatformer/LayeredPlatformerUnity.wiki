@@ -39,11 +39,11 @@ An overview of the test specifications is provided in this section. Numbering re
     * Movement
     * Attacks
     * Health and damage
- * Object behaviors - 3.9
+ * 2.2.4 - Object behaviors - 3.9
    * Platform collisions
     * Pitfall reactions
     * Camera movement
- * Levels - 3.6
+ * 2.2.5 - Levels - 3.6
    * Able to get from start to finish
     * Difficulty
     * Transitions into and out of levels
