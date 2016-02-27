@@ -1,4 +1,4 @@
-# Multilayer platformer
+# Layered Platformer Unity
 
 [Team Deliverables](Team Deliverables)
 
