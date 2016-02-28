@@ -61,12 +61,16 @@ This Requirements Document outlines the Functional Requirements for the Minimum 
  * This level will introduce major characters and the basic premise of the game's plot (as described in 3.7)
 * 3.5.2 Control tutorial
  * This level will teach the player how to use the controls and how to meet basic objectives, such as pushing buttons.
+* 3.5.3 Level assets
+ * This level will need music and images.
 
 #### 3.6 Full Level
 * 3.6.1 Minor enemies
  * This level will contain many minor enemies for the player to defeat
 * 3.6.2 Puzzles
  * This level will have a few puzzles for players to solve using the main player abilities.
+* 3.6.3 Level assets
+ * This level will need music and images.
 
 #### 3.7 Story Summary
 
