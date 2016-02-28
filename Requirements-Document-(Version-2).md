@@ -102,9 +102,9 @@ This investigation reveals that the Watcher named Charity has altered the origin
 #### 3.10 Enemies
 
  * 3.10.1 Basic Enemies
-  * The player will have a number of minor enemies to fight before reaching the Watcher at the end of the level.
+  * The player will have a number of minor enemies to fight before reaching the Watcher at the end of the level. Image assets are required for these enemies.
  * 3.10.2 Charity Watcher
-  * This enemy will act as a "boss" and will have similar abilities to the apprentice Watcher.  This enemy will have the ShadowBlink ability.
+  * This enemy will act as a "boss" and will have similar abilities to the apprentice Watcher.  This enemy will have the ShadowBlink ability.  Image assets are required for this enemy.
 
 ## 4 Semester Milestone
 
