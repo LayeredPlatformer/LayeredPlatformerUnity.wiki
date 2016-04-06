@@ -12,4 +12,4 @@ Team Deliverable #6: [Test Plan and Specification](Test-Plan-and-Specification) 
 
 Team Deliverable #7: Code Review Performed (Due 3/19/16)
 
-Team Deliverable #7: Video Report of Project (Due 4/6/16)
+Team Deliverable #8: Video Report of Project (Due 4/6/16)
