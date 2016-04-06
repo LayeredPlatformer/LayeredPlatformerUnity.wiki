@@ -12,4 +12,4 @@ Team Deliverable #6: [Test Plan and Specification](Test-Plan-and-Specification) 
 
 Team Deliverable #7: Code Review Performed (Due 3/19/16)
 
-Team Deliverable #8: [Video Report of Project](https://www.youtube.com/watch?v=SehtH2i82Og) (Due 4/6/16)
+Team Deliverable #8: [Video Report of Project](https://www.youtube.com/watch?v=__WBqwHOC7s) (Due 4/6/16)
